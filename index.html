@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -110,8 +109,8 @@ nav a{
 
 .course{
   background:white;
-  margin:0 3%;
-  padding:25px;
+  margin:25px 3%;
+  padding:35px 25px;
   border:2px solid #075be5;
   border-radius:20px;
   display:flex;
@@ -137,35 +136,6 @@ nav a{
   font-size:45px;
   color:#075be5;
   font-weight:bold;
-}
-
-.price{
-  text-align:center;
-}
-
-.price h2{
-  background:#075be5;
-  color:white;
-  padding:10px 20px;
-  border-radius:25px;
-  font-size:18px;
-}
-
-.price h1{
-  font-size:65px;
-  color:#ed2525;
-  margin:8px;
-}
-
-.buy{
-  background:#075be5;
-  color:white;
-  padding:20px 35px;
-  border-radius:15px;
-  font-size:22px;
-  font-weight:bold;
-  border:none;
-  cursor:pointer;
 }
 
 .features{
@@ -202,6 +172,7 @@ footer a{
 }
 
 @media(max-width:700px){
+
   header{
     justify-content:center;
     text-align:center;
@@ -225,20 +196,13 @@ footer a{
   }
 
   .course{
-    padding:20px 10px;
-  }
-
-  .price h1{
-    font-size:50px;
+    padding:30px 10px;
   }
 
   .features{
     grid-template-columns:repeat(2,1fr);
   }
 
-  .buy{
-    width:100%;
-  }
 }
 </style>
 </head>
@@ -246,7 +210,10 @@ footer a{
 <body>
 
 <header>
-  <div class="logo">SZ <span>10TH ACADEMY</span></div>
+
+  <div class="logo">
+    SZ <span>10TH ACADEMY</span>
+  </div>
 
   <nav>
     <a href="#home">Home</a>
@@ -255,44 +222,59 @@ footer a{
     <a href="#contact">Contact</a>
   </nav>
 
-  <a href="login.html" class="login">Login / Register</a>
+  <a href="login.html" class="login">
+    Login / Register
+  </a>
+
 </header>
 
 <section class="hero" id="home">
+
   <div class="hero-text">
-    <h1>Welcome <span>Students!</span></h1>
+
+    <h1>
+      Welcome <span>Students!</span>
+    </h1>
+
     <h2>Your Success is Our Mission</h2>
+
     <br>
-    <p>Study Smart, Score High, Build a Bright Future.</p>
-    <a href="#courses" class="start">Get Started →</a>
+
+    <p>
+      Study Smart, Score High, Build a Bright Future.
+    </p>
+
+    <a href="#courses" class="start">
+      Get Started →
+    </a>
+
   </div>
 
-  <div class="student">🎓📚</div>
+  <div class="student">
+    🎓📚
+  </div>
+
 </section>
 
 <section class="course" id="courses">
 
   <div class="subject">
+
     <div class="symbol">➗</div>
+
     Mathematics
+
   </div>
 
   <div class="plus">+</div>
 
   <div class="subject">
+
     <div class="symbol">🧪</div>
+
     Science
-  </div>
 
-  <div class="price">
-    <h2>Both Courses Together</h2>
-    <h1>₹29</h1>
-    <p>One Complete Package</p>
   </div>
-
-  <button class="buy" onclick="buyCourse()">
-    🛒 Buy Now →
-  </button>
 
 </section>
 
@@ -321,18 +303,20 @@ footer a{
 </section>
 
 <footer id="contact">
-  <p>© 2026 SZ 10TH ACADEMY. All Rights Reserved.</p>
-  <br>
-  <a href="#about">About Us</a> |
-  <a href="#contact">Contact Us</a> |
-  <a href="#">Privacy Policy</a>
-</footer>
 
-<script>
-function buyCourse(){
-  alert("₹29 Maths + Science Package. Secure payment setup is pending.");
-}
-</script>
+  <p>
+    © 2026 SZ 10TH ACADEMY. All Rights Reserved.
+  </p>
+
+  <br>
+
+  <a href="#about">About Us</a> |
+
+  <a href="#contact">Contact Us</a> |
+
+  <a href="#">Privacy Policy</a>
+
+</footer>
 
 </body>
 </html>
