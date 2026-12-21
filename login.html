@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SZ 10TH ACADEMY - Login</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial;
+ background:#eef2f8;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ min-height:100vh;
+}
+.login-box{
+ background:white;
+ width:90%;
+ max-width:380px;
+ padding:30px 22px;
+ border-radius:15px;
+ box-shadow:0 5px 20px #0002;
+ text-align:center;
+}
+h1{color:#173b68;font-size:25px}
+p{color:#666}
+input{
+ width:100%;
+ padding:13px;
+ margin:10px 0;
+ border:1px solid #ccc;
+ border-radius:7px;
+ font-size:15px;
+}
+button{
+ width:100%;
+ padding:13px;
+ background:#173b68;
+ color:white;
+ border:0;
+ border-radius:7px;
+ font-size:16px;
+ margin-top:12px;
+}
+#message{margin-top:15px;font-size:14px}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>🎓 SZ 10TH ACADEMY</h1>
+<p>Student Login</p>
+
+<form onsubmit="login(event)">
+<input type="email" id="email"
+placeholder="Enter Email" required>
+
+<input type="password" id="password"
+placeholder="Enter Password" required>
+
+<button type="submit">LOGIN</button>
+</form>
+
+<p id="message"></p>
+
+</div>
+
+<script>
+function login(event){
+ event.preventDefault();
+
+ document.getElementById("message").innerText =
+ "Demo Login: Real account system is not connected yet.";
+}
+</script>
+
+</body>
+</html>
