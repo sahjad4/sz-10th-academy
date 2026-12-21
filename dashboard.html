@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard - SZ 10TH ACADEMY</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+  margin: 0;
+  text-align: center;
+}
+header {
+  background: #173b80;
+  color: white;
+  padding: 22px;
+}
+.container {
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 350px;
+  border-radius: 12px;
+}
+button {
+  background: #1746a2;
+  color: white;
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>SZ 10TH ACADEMY</h2>
+<p>Student Dashboard</p>
+</header>
+
+<div class="container">
+  <h2 id="welcome">Welcome Student</h2>
+
+  <div class="card">
+    <h3>Mathematics</h3>
+    <p>Class 10 Mathematics Course</p>
+    <button onclick="location.href='mathematics.html'">Open Course</button>
+  </div>
+
+  <div class="card">
+    <h3>Science</h3>
+    <p>Class 10 Science Course</p>
+    <button onclick="location.href='science.html'">Open Course</button>
+  </div>
+
+  <button id="logoutBtn">Logout</button>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {
+  getAuth,
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBwo-UTSDvygvryY4cRpDomUuA7OAv4mQs",
+  authDomain: "sz-10th-academy.firebaseapp.com",
+  projectId: "sz-10th-academy",
+  storageBucket: "sz-10th-academy.firebasestorage.app",
+  messagingSenderId: "260180637591",
+  appId: "1:260180637591:web:d8fba3d7b4fe92e9ba76d2",
+  measurementId: "G-KQ3RG9FYMZ"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+onAuthStateChanged(auth, (user) => {
+  if (user) {
+    document.getElementById("welcome").textContent =
+      "Welcome, " + (user.displayName || user.email);
+  } else {
+    window.location.href = "login.html";
+  }
+});
+
+document.getElementById("logoutBtn").addEventListener("click", async () => {
+  await signOut(auth);
+  window.location.href = "login.html";
+});
+</script>
+
+</body>
+</html>
