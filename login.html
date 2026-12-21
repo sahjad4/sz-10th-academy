@@ -8,6 +8,7 @@
 
 <style>
 *{box-sizing:border-box}
+
 body{
  margin:0;
  font-family:Arial;
@@ -16,18 +17,22 @@ body{
  justify-content:center;
  align-items:center;
  min-height:100vh;
+ padding:15px;
 }
+
 .login-box{
  background:white;
- width:90%;
+ width:100%;
  max-width:380px;
  padding:30px 22px;
  border-radius:15px;
  box-shadow:0 5px 20px #0002;
  text-align:center;
 }
+
 h1{color:#173b68;font-size:25px}
 p{color:#666}
+
 input{
  width:100%;
  padding:13px;
@@ -36,6 +41,7 @@ input{
  border-radius:7px;
  font-size:15px;
 }
+
 button{
  width:100%;
  padding:13px;
@@ -45,8 +51,11 @@ button{
  border-radius:7px;
  font-size:16px;
  margin-top:12px;
+ cursor:pointer;
 }
+
 #message{margin-top:15px;font-size:14px}
+a{color:#173b68}
 </style>
 </head>
 
@@ -57,28 +66,133 @@ button{
 <h1>🎓 SZ 10TH ACADEMY</h1>
 <p>Student Login</p>
 
-<form onsubmit="login(event)">
+<form id="loginForm">
+
 <input type="email" id="email"
 placeholder="Enter Email" required>
 
 <input type="password" id="password"
 placeholder="Enter Password" required>
 
-<button type="submit">LOGIN</button>
+<button type="submit" id="loginBtn">LOGIN</button>
+
 </form>
 
 <p id="message"></p>
 
+<p>
+<a href="register.html">Create New Account</a>
+</p>
+
+<p>
+<a href="#" id="forgot">Forgot Password?</a>
+</p>
+
 </div>
 
-<script>
-function login(event){
- event.preventDefault();
+<script type="module">
 
- document.getElementById("message").innerText =
- "Demo Login: Real account system is not connected yet.";
-}
+import { initializeApp } from
+"https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+
+import {
+ getAuth,
+ signInWithEmailAndPassword,
+ sendPasswordResetEmail
+} from
+"https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+const firebaseConfig = {
+ apiKey: "AIzaSyBwo-UTSDvygvryY4cRpDomUuA7OAv4mQs",
+ authDomain: "sz-10th-academy.firebaseapp.com",
+ projectId: "sz-10th-academy",
+ appId: "1:260180637591:web:d8fba3d7b4fe92e9ba76d2"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+const message = document.getElementById("message");
+
+document.getElementById("loginForm")
+.addEventListener("submit", async (e) => {
+
+ e.preventDefault();
+
+ const email =
+ document.getElementById("email").value.trim();
+
+ const password =
+ document.getElementById("password").value;
+
+ const btn = document.getElementById("loginBtn");
+
+ btn.disabled = true;
+ btn.innerText = "PLEASE WAIT...";
+ message.innerText = "";
+
+ try {
+
+  await signInWithEmailAndPassword(
+   auth,email,password
+  );
+
+  message.style.color = "green";
+  message.innerText = "Login Successful!";
+
+  window.location.href = "dashboard.html";
+
+ } catch(error) {
+
+  message.style.color = "red";
+
+  if(error.code === "auth/invalid-credential"){
+   message.innerText = "Wrong Email or Password.";
+  }
+  else if(error.code === "auth/too-many-requests"){
+   message.innerText = "Too many attempts. Try later.";
+  }
+  else{
+   message.innerText = error.message;
+  }
+
+  btn.disabled = false;
+  btn.innerText = "LOGIN";
+ }
+
+});
+
+document.getElementById("forgot")
+.addEventListener("click", async (e) => {
+
+ e.preventDefault();
+
+ const email =
+ document.getElementById("email").value.trim();
+
+ if(!email){
+  message.style.color = "red";
+  message.innerText = "Enter your email first.";
+  return;
+ }
+
+ try{
+  await sendPasswordResetEmail(auth,email);
+
+  message.style.color = "green";
+  message.innerText = "Password reset email sent.";
+
+ }catch(error){
+
+  message.style.color = "red";
+  message.innerText = error.message;
+
+ }
+
+});
+
 </script>
 
 </body>
 </html>
+
