@@ -1,271 +1,326 @@
 
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SZ 10TH ACADEMY</title>
-
 <style>
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
-}
-body{
- font-family:Arial,sans-serif;
- background:#f3f5fa;
- color:#172033;
-}
-header{
- background:#10294b;
- color:white;
- text-align:center;
- padding:22px 10px;
-}
-header h1{font-size:28px}
-header p{margin-top:8px;color:#cbd5e1}
-nav{
- background:#1c3c65;
- padding:14px;
- text-align:center;
-}
-nav a{
- color:white;
- text-decoration:none;
- margin:10px;
- font-size:14px;
-}
-.hero{
- background:linear-gradient(135deg,#10294b,#2563a5);
- color:white;
- text-align:center;
- padding:50px 15px;
-}
-.hero h2{font-size:29px}
-.hero p{margin:14px 0;line-height:1.7}
-.price{
- color:#ffdf43;
- font-size:42px;
- font-weight:bold;
- margin:15px;
-}
-.btn{
- display:inline-block;
- background:#16a34a;
- color:white;
- border:none;
- border-radius:7px;
- padding:13px 22px;
- text-decoration:none;
- font-weight:bold;
- cursor:pointer;
-}
-.container{
- max-width:900px;
- margin:auto;
- padding:25px 15px;
-}
-.heading{
- text-align:center;
- margin-bottom:22px;
- color:#163b69;
-}
-.cards{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:17px;
-}
-.card{
- background:white;
- padding:22px;
- border-radius:12px;
- box-shadow:0 3px 12px #0001;
-}
-.card h3{
- color:#164477;
- margin-bottom:12px;
-}
-.card p{line-height:1.7;color:#555}
-.card ul{
- padding-left:20px;
- line-height:2;
-}
-.course{
- background:white;
- padding:18px;
- margin:14px 0;
- border-radius:10px;
-}
-.course h3{color:#164477;margin-bottom:10px}
-details{margin-top:12px}
-summary{cursor:pointer;font-weight:bold}
-.notice{
- background:#fff4ce;
- padding:12px;
- border-radius:8px;
- margin-top:15px;
- font-size:13px;
- line-height:1.6;
-}
-footer{
- background:#10294b;
- color:white;
- text-align:center;
- padding:25px 10px;
- line-height:2;
- margin-top:25px;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f3f7ff;color:#172554}
+header{background:#0755c9;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:21px;font-weight:bold}
+nav{display:flex;gap:10px;flex-wrap:wrap}
+button{cursor:pointer;border:0;border-radius:8px;padding:11px 17px;font-weight:bold}
+.navbtn{background:white;color:#0755c9}
+.hero{text-align:center;padding:65px 18px;background:linear-gradient(135deg,#0755c9,#3b82f6);color:white}
+.hero h1{font-size:34px;margin-bottom:15px}
+.hero p{line-height:1.7;margin-bottom:20px}
+.primary{background:#ffcf33;color:#17336b}
+section{padding:35px 6%}
+h2{text-align:center;margin-bottom:22px;color:#0755c9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card,.panel{background:white;padding:22px;border-radius:14px;box-shadow:0 4px 18px #153e7514}
+.card h3{margin-bottom:12px;color:#0755c9}
+.card p{line-height:1.6;margin-bottom:14px;color:#475569}
+.price{font-size:25px;font-weight:bold;margin:12px 0;color:#0755c9}
+.blue{background:#0755c9;color:white}
+.yellow{background:#ffcf33;color:#17336b}
+.panel{max-width:440px;margin:30px auto}
+.panel h2{margin-bottom:18px}
+input{width:100%;padding:13px;margin:8px 0 13px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px}
+label{font-weight:bold;font-size:14px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.small{font-size:13px;color:#64748b;line-height:1.6}
+.notice{padding:12px;background:#eff6ff;border-radius:8px;margin:12px 0;line-height:1.5}
+.hidden{display:none!important}
+footer{text-align:center;padding:25px;background:#082f70;color:white;line-height:1.8}
+#message{margin:12px 0;color:#0755c9;line-height:1.5}
 </style>
 </head>
-
 <body>
 
 <header>
-<h1>🎓 SZ 10TH ACADEMY</h1>
-<p>Bihar Board Class 10 Education</p>
+  <div class="logo">SZ 10TH ACADEMY</div>
+  <nav>
+    <button class="navbtn" onclick="showHome()">Home</button>
+    <button class="navbtn" onclick="showAuth('login')">Login</button>
+    <button class="navbtn" onclick="showAuth('register')">Register</button>
+    <button class="navbtn hidden" id="dashNav" onclick="showDashboard()">Dashboard</button>
+    <button class="navbtn hidden" id="logoutNav" onclick="logout()">Logout</button>
+  </nav>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#courses">Courses</a>
-<a href="#syllabus">Syllabus</a>
-<a href="#about">About</a>
-</nav>
+<main>
+  <div id="homePage">
+    <div class="hero">
+      <h1>Welcome to SZ 10TH ACADEMY</h1>
+      <p>Your learning journey starts here.<br>
+      Learn Maths and Science with simple lessons and practice.</p>
+      <button class="primary" onclick="showAuth('register')">Create Student Account</button>
+      <button class="navbtn" onclick="showAuth('login')">Student Login</button>
+    </div>
 
-<section class="hero" id="home">
-<h2>Welcome Students!</h2>
-<p>
-Bihar Board Class 10 Mathematics
-<br>
-and Science Complete Course
-</p>
-<div class="price">₹29 ONLY</div>
-<p>Learn Smart • Learn Better</p>
-<a href="#courses" class="btn">Explore Courses</a>
-</section>
+    <section>
+      <h2>Our Courses</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Mathematics</h3>
+          <p>Class 10 Mathematics course. Learn concepts and practise questions.</p>
+          <div class="price">₹29</div>
+          <button class="blue" onclick="buyCourse('Mathematics')">Buy Now</button>
+        </div>
+        <div class="card">
+          <h3>Science</h3>
+          <p>Class 10 Science course. Study important topics and practise.</p>
+          <div class="price">₹29</div>
+          <button class="blue" onclick="buyCourse('Science')">Buy Now</button>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Why Choose Us?</h2>
+      <div class="cards">
+        <div class="card"><h3>Easy Learning</h3><p>Simple explanations for students.</p></div>
+        <div class="card"><h3>Student Account</h3><p>Sign in to access your student dashboard.</p></div>
+        <div class="card"><h3>Learn Anywhere</h3><p>Use the website on mobile or computer.</p></div>
+      </div>
+    </section>
+  </div>
 
-<section class="container" id="courses">
-<h2 class="heading">📚 OUR COURSES</h2>
+  <div id="authPage" class="hidden">
+    <div class="panel">
+      <h2 id="authTitle">Student Login</h2>
+      <div id="nameField" class="hidden">
+        <label>Student Name</label>
+        <input id="studentName" type="text" placeholder="Enter your name">
+      </div>
+      <label>Email Address</label>
+      <input id="email" type="email" placeholder="Enter email" autocomplete="email">
+      <label>Password</label>
+      <input id="password" type="password" placeholder="Enter password" autocomplete="current-password">
+      <button class="blue" id="authSubmit" style="width:100%" onclick="submitAuth()">Login</button>
+      <div id="message"></div>
+      <div class="actions">
+        <button class="yellow" onclick="showAuth('login')">Login</button>
+        <button class="yellow" onclick="showAuth('register')">Register</button>
+      </div>
+      <p class="small" style="margin-top:15px">
+        <a href="#" onclick="forgotPassword();return false">Forgot Password?</a>
+      </p>
+      <p class="small" style="margin-top:10px">Registration ke baad email verification link bheja jayega. Verified email se login karein.</p>
+    </div>
+  </div>
 
-<div class="cards">
-
-<div class="card">
-<h3>📐 Mathematics</h3>
-<p>Class 10 Bihar Board Mathematics</p>
-<ul>
-<li>Chapter-wise Notes</li>
-<li>Formula Sheets</li>
-<li>Video Lectures</li>
-<li>MCQ Practice</li>
-<li>Model Questions</li>
-</ul>
-</div>
-
-<div class="card">
-<h3>🔬 Science</h3>
-<p>Class 10 Bihar Board Science</p>
-<ul>
-<li>Physics</li>
-<li>Chemistry</li>
-<li>Biology</li>
-<li>Chapter-wise Notes</li>
-<li>MCQ Practice</li>
-</ul>
-</div>
-
-</div>
-
-<div class="card" style="text-align:center;margin-top:20px">
-<h2>Complete Course</h2>
-<div class="price">₹29</div>
-<p>Mathematics + Science</p>
-<br>
-<button class="btn" onclick="alert('Online payment will be activated after secure payment setup.')">
-BUY COURSE ₹29
-</button>
-<div class="notice">
-Demo payment button. Real payment is not active yet.
-</div>
-</div>
-</section>
-
-<section class="container" id="syllabus">
-<h2 class="heading">📖 CLASS 10 SYLLABUS</h2>
-
-<div class="course">
-<h3>📐 Mathematics</h3>
-<details>
-<summary>View All Chapters</summary>
-<ul>
-<li>वास्तविक संख्याएँ</li>
-<li>बहुपद</li>
-<li>दो चर वाले रैखिक समीकरण युग्म</li>
-<li>द्विघात समीकरण</li>
-<li>समांतर श्रेढ़ियाँ</li>
-<li>त्रिभुज</li>
-<li>निर्देशांक ज्यामिति</li>
-<li>त्रिकोणमिति का परिचय</li>
-<li>त्रिकोणमिति के कुछ अनुप्रयोग</li>
-<li>वृत्त</li>
-<li>रचनाएँ</li>
-<li>वृत्तों से संबंधित क्षेत्रफल</li>
-<li>पृष्ठीय क्षेत्रफल और आयतन</li>
-<li>सांख्यिकी</li>
-<li>प्रायिकता</li>
-</ul>
-</details>
-</div>
-
-<div class="course">
-<h3>🔬 Science</h3>
-<details>
-<summary>View All Chapters</summary>
-<ul>
-<li>रासायनिक अभिक्रियाएँ एवं समीकरण</li>
-<li>अम्ल, क्षारक एवं लवण</li>
-<li>धातु एवं अधातु</li>
-<li>कार्बन एवं उसके यौगिक</li>
-<li>तत्वों का आवर्त वर्गीकरण</li>
-<li>जैव प्रक्रम</li>
-<li>नियंत्रण एवं समन्वय</li>
-<li>जीव जनन कैसे करते हैं</li>
-<li>आनुवंशिकता एवं जैव विकास</li>
-<li>प्रकाश - परावर्तन एवं अपवर्तन</li>
-<li>मानव नेत्र तथा रंगबिरंगा संसार</li>
-<li>विद्युत</li>
-<li>विद्युत धारा के चुंबकीय प्रभाव</li>
-<li>ऊर्जा के स्रोत</li>
-<li>हमारा पर्यावरण</li>
-<li>प्राकृतिक संसाधनों का सतत प्रबंधन</li>
-</ul>
-</details>
-</div>
-
-<div class="notice">
-सभी अध्यायों को लागू BSEB परीक्षा सिलेबस के अनुसार जाँचकर पढ़ाई की सामग्री जोड़ें।
-</div>
-</section>
-
-<section class="container" id="about">
-<div class="card">
-<h2>About SZ 10TH ACADEMY</h2>
-<br>
-<p>
-SZ 10TH ACADEMY is an educational
-platform for Bihar Board Class 10 students.
-Our mission is to provide affordable
-Mathematics and Science education.
-</p>
-</div>
-</section>
+  <div id="dashboardPage" class="hidden">
+    <section>
+      <div class="panel">
+        <h2>Student Dashboard</h2>
+        <p>Welcome, <strong id="studentEmail"></strong></p>
+        <div class="notice">Your student account is active.</div>
+        <h3 style="margin:15px 0">Available Courses</h3>
+        <div class="cards">
+          <div class="card">
+            <h3>Mathematics</h3>
+            <p>Complete Class 10 Maths Course</p>
+            <button class="blue" onclick="buyCourse('Mathematics')">Buy Now - ₹29</button>
+          </div>
+          <div class="card">
+            <h3>Science</h3>
+            <p>Complete Class 10 Science Course</p>
+            <button class="blue" onclick="buyCourse('Science')">Buy Now - ₹29</button>
+          </div>
+        </div>
+        <p class="small" style="margin-top:18px">Course content will be available after secure payment verification.</p>
+        <button class="blue" style="margin-top:18px" onclick="logout()">Logout</button>
+      </div>
+    </section>
+  </div>
+</main>
 
 <footer>
-<h3>SZ 10TH ACADEMY</h3>
-<p>Learn Today, Lead Tomorrow.</p>
-<p>Bihar Board | Class 10 | Mathematics & Science</p>
-<p>© 2026 SZ 10TH ACADEMY</p>
+  <strong>SZ 10TH ACADEMY</strong><br>
+  Learn Today, Lead Tomorrow.<br>
+  © 2026 SZ 10TH ACADEMY
 </footer>
 
+<script type="module">
+import { initializeApp } from
+"https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+
+import {
+  getAuth, createUserWithEmailAndPassword,
+  signInWithEmailAndPassword, sendEmailVerification,
+  sendPasswordResetEmail, signOut, onAuthStateChanged,
+  updateProfile
+} from
+"https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBwo-UTSDvygvryY4cRpDomUuA7OAv4mQs",
+  authDomain: "sz-10th-academy.firebaseapp.com",
+  projectId: "sz-10th-academy",
+  storageBucket: "sz-10th-academy.firebasestorage.app",
+  messagingSenderId: "260180637591",
+  appId: "1:260180637591:web:d8fba3d7b4fe92e9ba76d2",
+  measurementId: "G-KQ3RG9FYMZ"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+const homePage = document.getElementById("homePage");
+const authPage = document.getElementById("authPage");
+const dashboardPage = document.getElementById("dashboardPage");
+const message = document.getElementById("message");
+
+let authMode = "login";
+
+function hidePages(){
+  homePage.classList.add("hidden");
+  authPage.classList.add("hidden");
+  dashboardPage.classList.add("hidden");
+}
+
+window.showHome = function(){
+  hidePages();
+  homePage.classList.remove("hidden");
+  message.textContent = "";
+};
+
+window.showAuth = function(mode){
+  hidePages();
+  authPage.classList.remove("hidden");
+  authMode = mode;
+  message.textContent = "";
+
+  const isRegister = mode === "register";
+  document.getElementById("authTitle").textContent =
+    isRegister ? "Create Student Account" : "Student Login";
+  document.getElementById("authSubmit").textContent =
+    isRegister ? "Register" : "Login";
+  document.getElementById("nameField").classList.toggle("hidden",!isRegister);
+  document.getElementById("password").autocomplete =
+    isRegister ? "new-password" : "current-password";
+};
+
+window.showDashboard = function(){
+  if(!auth.currentUser || !auth.currentUser.emailVerified){
+    showAuth("login");
+    return;
+  }
+  hidePages();
+  dashboardPage.classList.remove("hidden");
+  document.getElementById("studentEmail").textContent =
+    auth.currentUser.email;
+};
+
+window.submitAuth = async function(){
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+  const name = document.getElementById("studentName").value.trim();
+
+  message.textContent = "";
+
+  if(!email || !password){
+    message.textContent = "Please enter email and password.";
+    return;
+  }
+
+  if(password.length < 6){
+    message.textContent = "Password must be at least 6 characters.";
+    return;
+  }
+
+  const submitButton = document.getElementById("authSubmit");
+  submitButton.disabled = true;
+
+  try{
+    if(authMode === "register"){
+      if(!name){
+        message.textContent = "Please enter your name.";
+        return;
+      }
+
+      const result = await createUserWithEmailAndPassword(auth,email,password);
+      await updateProfile(result.user,{displayName:name});
+      await sendEmailVerification(result.user);
+      await signOut(auth);
+
+      message.textContent =
+        "Account created! Check your email and verify it, then login.";
+      showAuth("login");
+      message.textContent =
+        "Registration successful. Verify your email, then login.";
+    }else{
+      const result = await signInWithEmailAndPassword(auth,email,password);
+
+      if(!result.user.emailVerified){
+        await sendEmailVerification(result.user);
+        await signOut(auth);
+        message.textContent =
+          "Please verify your email first. A new verification link was sent.";
+        return;
+      }
+
+      showDashboard();
+    }
+  }catch(error){
+    message.textContent = friendlyError(error.code);
+  }finally{
+    submitButton.disabled = false;
+  }
+};
+
+window.forgotPassword = async function(){
+  const email = document.getElementById("email").value.trim();
+  if(!email){
+    message.textContent = "Enter your email address first.";
+    return;
+  }
+  try{
+    await sendPasswordResetEmail(auth,email);
+    message.textContent = "Password reset link sent. Check your email.";
+  }catch(error){
+    message.textContent = friendlyError(error.code);
+  }
+};
+
+window.logout = async function(){
+  await signOut(auth);
+  showHome();
+};
+
+window.buyCourse = function(course){
+  alert(course + " course: Secure payment setup is not ready yet. No payment has been taken.");
+};
+
+function friendlyError(code){
+  const errors = {
+    "auth/email-already-in-use":"This email is already registered.",
+    "auth/invalid-email":"Please enter a valid email.",
+    "auth/weak-password":"Choose a stronger password.",
+    "auth/invalid-credential":"Email or password is incorrect.",
+    "auth/network-request-failed":"Check your internet connection.",
+    "auth/too-many-requests":"Too many attempts. Try again later."
+  };
+  return errors[code] || "Something went wrong. Please try again.";
+}
+
+onAuthStateChanged(auth,user=>{
+  document.getElementById("dashNav").classList.toggle(
+    "hidden",!user || !user.emailVerified
+  );
+  document.getElementById("logoutNav").classList.toggle(
+    "hidden",!user
+  );
+
+  if(user && user.emailVerified){
+    showDashboard();
+  }else{
+    showHome();
+  }
+});
+</script>
 </body>
 </html>
