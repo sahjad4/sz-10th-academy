@@ -1,326 +1,338 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SZ 10TH ACADEMY</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f3f7ff;color:#172554}
-header{background:#0755c9;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:21px;font-weight:bold}
-nav{display:flex;gap:10px;flex-wrap:wrap}
-button{cursor:pointer;border:0;border-radius:8px;padding:11px 17px;font-weight:bold}
-.navbtn{background:white;color:#0755c9}
-.hero{text-align:center;padding:65px 18px;background:linear-gradient(135deg,#0755c9,#3b82f6);color:white}
-.hero h1{font-size:34px;margin-bottom:15px}
-.hero p{line-height:1.7;margin-bottom:20px}
-.primary{background:#ffcf33;color:#17336b}
-section{padding:35px 6%}
-h2{text-align:center;margin-bottom:22px;color:#0755c9}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card,.panel{background:white;padding:22px;border-radius:14px;box-shadow:0 4px 18px #153e7514}
-.card h3{margin-bottom:12px;color:#0755c9}
-.card p{line-height:1.6;margin-bottom:14px;color:#475569}
-.price{font-size:25px;font-weight:bold;margin:12px 0;color:#0755c9}
-.blue{background:#0755c9;color:white}
-.yellow{background:#ffcf33;color:#17336b}
-.panel{max-width:440px;margin:30px auto}
-.panel h2{margin-bottom:18px}
-input{width:100%;padding:13px;margin:8px 0 13px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px}
-label{font-weight:bold;font-size:14px}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.small{font-size:13px;color:#64748b;line-height:1.6}
-.notice{padding:12px;background:#eff6ff;border-radius:8px;margin:12px 0;line-height:1.5}
-.hidden{display:none!important}
-footer{text-align:center;padding:25px;background:#082f70;color:white;line-height:1.8}
-#message{margin:12px 0;color:#0755c9;line-height:1.5}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#f3f7ff;
+  color:#102653;
+}
+
+header{
+  background:white;
+  padding:15px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+  border-bottom:3px solid #075be5;
+}
+
+.logo{
+  font-size:25px;
+  font-weight:bold;
+  color:#075be5;
+}
+
+.logo span{
+  color:#111;
+}
+
+nav{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  text-decoration:none;
+  color:#102653;
+  font-weight:bold;
+}
+
+.login{
+  background:#075be5;
+  color:white;
+  padding:12px 18px;
+  border-radius:10px;
+  text-decoration:none;
+}
+
+.hero{
+  padding:65px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:25px;
+  background:linear-gradient(120deg,#fff,#dceaff);
+}
+
+.hero-text{
+  flex:1;
+  min-width:250px;
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:18px;
+}
+
+.hero h1 span{
+  color:#075be5;
+}
+
+.hero p{
+  font-size:19px;
+  color:#405477;
+  margin-bottom:25px;
+}
+
+.start{
+  display:inline-block;
+  background:#075be5;
+  color:white;
+  padding:15px 35px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.student{
+  font-size:130px;
+  text-align:center;
+  flex:1;
+  min-width:200px;
+}
+
+.course{
+  background:white;
+  margin:0 3%;
+  padding:25px;
+  border:2px solid #075be5;
+  border-radius:20px;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+  box-shadow:0 5px 15px #0001;
+}
+
+.subject{
+  text-align:center;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.subject .symbol{
+  font-size:45px;
+  margin-bottom:8px;
+}
+
+.plus{
+  font-size:45px;
+  color:#075be5;
+  font-weight:bold;
+}
+
+.price{
+  text-align:center;
+}
+
+.price h2{
+  background:#075be5;
+  color:white;
+  padding:10px 20px;
+  border-radius:25px;
+  font-size:18px;
+}
+
+.price h1{
+  font-size:65px;
+  color:#ed2525;
+  margin:8px;
+}
+
+.buy{
+  background:#075be5;
+  color:white;
+  padding:20px 35px;
+  border-radius:15px;
+  font-size:22px;
+  font-weight:bold;
+  border:none;
+  cursor:pointer;
+}
+
+.features{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  padding:45px 5%;
+  text-align:center;
+}
+
+.feature{
+  background:white;
+  padding:22px 10px;
+  border-radius:12px;
+  font-weight:bold;
+}
+
+.feature div{
+  font-size:35px;
+  margin-bottom:10px;
+}
+
+footer{
+  background:#092653;
+  color:white;
+  padding:25px 5%;
+  text-align:center;
+}
+
+footer a{
+  color:white;
+  margin:8px;
+  text-decoration:none;
+}
+
+@media(max-width:700px){
+  header{
+    justify-content:center;
+    text-align:center;
+  }
+
+  nav{
+    justify-content:center;
+  }
+
+  .hero{
+    text-align:center;
+    padding:40px 5%;
+  }
+
+  .hero h1{
+    font-size:35px;
+  }
+
+  .student{
+    font-size:90px;
+  }
+
+  .course{
+    padding:20px 10px;
+  }
+
+  .price h1{
+    font-size:50px;
+  }
+
+  .features{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .buy{
+    width:100%;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">SZ 10TH ACADEMY</div>
+  <div class="logo">SZ <span>10TH ACADEMY</span></div>
+
   <nav>
-    <button class="navbtn" onclick="showHome()">Home</button>
-    <button class="navbtn" onclick="showAuth('login')">Login</button>
-    <button class="navbtn" onclick="showAuth('register')">Register</button>
-    <button class="navbtn hidden" id="dashNav" onclick="showDashboard()">Dashboard</button>
-    <button class="navbtn hidden" id="logoutNav" onclick="logout()">Logout</button>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
   </nav>
+
+  <a href="login.html" class="login">Login / Register</a>
 </header>
 
-<main>
-  <div id="homePage">
-    <div class="hero">
-      <h1>Welcome to SZ 10TH ACADEMY</h1>
-      <p>Your learning journey starts here.<br>
-      Learn Maths and Science with simple lessons and practice.</p>
-      <button class="primary" onclick="showAuth('register')">Create Student Account</button>
-      <button class="navbtn" onclick="showAuth('login')">Student Login</button>
-    </div>
-
-    <section>
-      <h2>Our Courses</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Mathematics</h3>
-          <p>Class 10 Mathematics course. Learn concepts and practise questions.</p>
-          <div class="price">₹29</div>
-          <button class="blue" onclick="buyCourse('Mathematics')">Buy Now</button>
-        </div>
-        <div class="card">
-          <h3>Science</h3>
-          <p>Class 10 Science course. Study important topics and practise.</p>
-          <div class="price">₹29</div>
-          <button class="blue" onclick="buyCourse('Science')">Buy Now</button>
-        </div>
-      </div>
-    </section>
-    <section>
-      <h2>Why Choose Us?</h2>
-      <div class="cards">
-        <div class="card"><h3>Easy Learning</h3><p>Simple explanations for students.</p></div>
-        <div class="card"><h3>Student Account</h3><p>Sign in to access your student dashboard.</p></div>
-        <div class="card"><h3>Learn Anywhere</h3><p>Use the website on mobile or computer.</p></div>
-      </div>
-    </section>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Welcome <span>Students!</span></h1>
+    <h2>Your Success is Our Mission</h2>
+    <br>
+    <p>Study Smart, Score High, Build a Bright Future.</p>
+    <a href="#courses" class="start">Get Started →</a>
   </div>
 
-  <div id="authPage" class="hidden">
-    <div class="panel">
-      <h2 id="authTitle">Student Login</h2>
-      <div id="nameField" class="hidden">
-        <label>Student Name</label>
-        <input id="studentName" type="text" placeholder="Enter your name">
-      </div>
-      <label>Email Address</label>
-      <input id="email" type="email" placeholder="Enter email" autocomplete="email">
-      <label>Password</label>
-      <input id="password" type="password" placeholder="Enter password" autocomplete="current-password">
-      <button class="blue" id="authSubmit" style="width:100%" onclick="submitAuth()">Login</button>
-      <div id="message"></div>
-      <div class="actions">
-        <button class="yellow" onclick="showAuth('login')">Login</button>
-        <button class="yellow" onclick="showAuth('register')">Register</button>
-      </div>
-      <p class="small" style="margin-top:15px">
-        <a href="#" onclick="forgotPassword();return false">Forgot Password?</a>
-      </p>
-      <p class="small" style="margin-top:10px">Registration ke baad email verification link bheja jayega. Verified email se login karein.</p>
-    </div>
+  <div class="student">🎓📚</div>
+</section>
+
+<section class="course" id="courses">
+
+  <div class="subject">
+    <div class="symbol">➗</div>
+    Mathematics
   </div>
 
-  <div id="dashboardPage" class="hidden">
-    <section>
-      <div class="panel">
-        <h2>Student Dashboard</h2>
-        <p>Welcome, <strong id="studentEmail"></strong></p>
-        <div class="notice">Your student account is active.</div>
-        <h3 style="margin:15px 0">Available Courses</h3>
-        <div class="cards">
-          <div class="card">
-            <h3>Mathematics</h3>
-            <p>Complete Class 10 Maths Course</p>
-            <button class="blue" onclick="buyCourse('Mathematics')">Buy Now - ₹29</button>
-          </div>
-          <div class="card">
-            <h3>Science</h3>
-            <p>Complete Class 10 Science Course</p>
-            <button class="blue" onclick="buyCourse('Science')">Buy Now - ₹29</button>
-          </div>
-        </div>
-        <p class="small" style="margin-top:18px">Course content will be available after secure payment verification.</p>
-        <button class="blue" style="margin-top:18px" onclick="logout()">Logout</button>
-      </div>
-    </section>
-  </div>
-</main>
+  <div class="plus">+</div>
 
-<footer>
-  <strong>SZ 10TH ACADEMY</strong><br>
-  Learn Today, Lead Tomorrow.<br>
-  © 2026 SZ 10TH ACADEMY
+  <div class="subject">
+    <div class="symbol">🧪</div>
+    Science
+  </div>
+
+  <div class="price">
+    <h2>Both Courses Together</h2>
+    <h1>₹29</h1>
+    <p>One Complete Package</p>
+  </div>
+
+  <button class="buy" onclick="buyCourse()">
+    🛒 Buy Now →
+  </button>
+
+</section>
+
+<section class="features" id="about">
+
+  <div class="feature">
+    <div>📖</div>
+    Easy Notes & Practice
+  </div>
+
+  <div class="feature">
+    <div>📝</div>
+    Online Tests & Quizzes
+  </div>
+
+  <div class="feature">
+    <div>▶️</div>
+    Concept Videos
+  </div>
+
+  <div class="feature">
+    <div>🎧</div>
+    Student Support
+  </div>
+
+</section>
+
+<footer id="contact">
+  <p>© 2026 SZ 10TH ACADEMY. All Rights Reserved.</p>
+  <br>
+  <a href="#about">About Us</a> |
+  <a href="#contact">Contact Us</a> |
+  <a href="#">Privacy Policy</a>
 </footer>
 
-<script type="module">
-import { initializeApp } from
-"https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-
-import {
-  getAuth, createUserWithEmailAndPassword,
-  signInWithEmailAndPassword, sendEmailVerification,
-  sendPasswordResetEmail, signOut, onAuthStateChanged,
-  updateProfile
-} from
-"https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
-
-const firebaseConfig = {
-  apiKey: "AIzaSyBwo-UTSDvygvryY4cRpDomUuA7OAv4mQs",
-  authDomain: "sz-10th-academy.firebaseapp.com",
-  projectId: "sz-10th-academy",
-  storageBucket: "sz-10th-academy.firebasestorage.app",
-  messagingSenderId: "260180637591",
-  appId: "1:260180637591:web:d8fba3d7b4fe92e9ba76d2",
-  measurementId: "G-KQ3RG9FYMZ"
-};
-
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-
-const homePage = document.getElementById("homePage");
-const authPage = document.getElementById("authPage");
-const dashboardPage = document.getElementById("dashboardPage");
-const message = document.getElementById("message");
-
-let authMode = "login";
-
-function hidePages(){
-  homePage.classList.add("hidden");
-  authPage.classList.add("hidden");
-  dashboardPage.classList.add("hidden");
+<script>
+function buyCourse(){
+  alert("₹29 Maths + Science Package. Secure payment setup is pending.");
 }
-
-window.showHome = function(){
-  hidePages();
-  homePage.classList.remove("hidden");
-  message.textContent = "";
-};
-
-window.showAuth = function(mode){
-  hidePages();
-  authPage.classList.remove("hidden");
-  authMode = mode;
-  message.textContent = "";
-
-  const isRegister = mode === "register";
-  document.getElementById("authTitle").textContent =
-    isRegister ? "Create Student Account" : "Student Login";
-  document.getElementById("authSubmit").textContent =
-    isRegister ? "Register" : "Login";
-  document.getElementById("nameField").classList.toggle("hidden",!isRegister);
-  document.getElementById("password").autocomplete =
-    isRegister ? "new-password" : "current-password";
-};
-
-window.showDashboard = function(){
-  if(!auth.currentUser || !auth.currentUser.emailVerified){
-    showAuth("login");
-    return;
-  }
-  hidePages();
-  dashboardPage.classList.remove("hidden");
-  document.getElementById("studentEmail").textContent =
-    auth.currentUser.email;
-};
-
-window.submitAuth = async function(){
-  const email = document.getElementById("email").value.trim();
-  const password = document.getElementById("password").value;
-  const name = document.getElementById("studentName").value.trim();
-
-  message.textContent = "";
-
-  if(!email || !password){
-    message.textContent = "Please enter email and password.";
-    return;
-  }
-
-  if(password.length < 6){
-    message.textContent = "Password must be at least 6 characters.";
-    return;
-  }
-
-  const submitButton = document.getElementById("authSubmit");
-  submitButton.disabled = true;
-
-  try{
-    if(authMode === "register"){
-      if(!name){
-        message.textContent = "Please enter your name.";
-        return;
-      }
-
-      const result = await createUserWithEmailAndPassword(auth,email,password);
-      await updateProfile(result.user,{displayName:name});
-      await sendEmailVerification(result.user);
-      await signOut(auth);
-
-      message.textContent =
-        "Account created! Check your email and verify it, then login.";
-      showAuth("login");
-      message.textContent =
-        "Registration successful. Verify your email, then login.";
-    }else{
-      const result = await signInWithEmailAndPassword(auth,email,password);
-
-      if(!result.user.emailVerified){
-        await sendEmailVerification(result.user);
-        await signOut(auth);
-        message.textContent =
-          "Please verify your email first. A new verification link was sent.";
-        return;
-      }
-
-      showDashboard();
-    }
-  }catch(error){
-    message.textContent = friendlyError(error.code);
-  }finally{
-    submitButton.disabled = false;
-  }
-};
-
-window.forgotPassword = async function(){
-  const email = document.getElementById("email").value.trim();
-  if(!email){
-    message.textContent = "Enter your email address first.";
-    return;
-  }
-  try{
-    await sendPasswordResetEmail(auth,email);
-    message.textContent = "Password reset link sent. Check your email.";
-  }catch(error){
-    message.textContent = friendlyError(error.code);
-  }
-};
-
-window.logout = async function(){
-  await signOut(auth);
-  showHome();
-};
-
-window.buyCourse = function(course){
-  alert(course + " course: Secure payment setup is not ready yet. No payment has been taken.");
-};
-
-function friendlyError(code){
-  const errors = {
-    "auth/email-already-in-use":"This email is already registered.",
-    "auth/invalid-email":"Please enter a valid email.",
-    "auth/weak-password":"Choose a stronger password.",
-    "auth/invalid-credential":"Email or password is incorrect.",
-    "auth/network-request-failed":"Check your internet connection.",
-    "auth/too-many-requests":"Too many attempts. Try again later."
-  };
-  return errors[code] || "Something went wrong. Please try again.";
-}
-
-onAuthStateChanged(auth,user=>{
-  document.getElementById("dashNav").classList.toggle(
-    "hidden",!user || !user.emailVerified
-  );
-  document.getElementById("logoutNav").classList.toggle(
-    "hidden",!user
-  );
-
-  if(user && user.emailVerified){
-    showDashboard();
-  }else{
-    showHome();
-  }
-});
 </script>
+
 </body>
 </html>
