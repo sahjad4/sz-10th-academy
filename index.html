@@ -1,253 +1,310 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SZ 10TH ACADEMY</title>
 
 <style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
-  font-family:Arial,sans-serif;
-  background:#f3f7ff;
-  color:#102653;
+  font-family:Arial,"Noto Sans Devanagari",sans-serif;
+  background:#f3f7ff;color:#102653;
 }
-
 header{
-  background:white;
-  padding:15px 5%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:15px;
-  border-bottom:3px solid #075be5;
+  background:white;padding:15px 5%;display:flex;
+  justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:15px;border-bottom:3px solid #075be5;
 }
-
-.logo{
-  font-size:25px;
-  font-weight:bold;
-  color:#075be5;
+.logo{font-size:24px;font-weight:bold;color:#075be5}
+.logo span{color:#111}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#102653;font-weight:bold}
+.login,.start{
+  background:#075be5;color:white;padding:12px 18px;
+  border-radius:10px;text-decoration:none;font-weight:bold;
 }
-
-.logo span{
-  color:#111;
-}
-
-nav{
-  display:flex;
-  gap:20px;
-  flex-wrap:wrap;
-}
-
-nav a{
-  text-decoration:none;
-  color:#102653;
-  font-weight:bold;
-}
-
-.login{
-  background:#075be5;
-  color:white;
-  padding:12px 18px;
-  border-radius:10px;
-  text-decoration:none;
-}
-
 .hero{
-  padding:65px 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:25px;
+  padding:60px 7%;display:flex;align-items:center;
+  justify-content:space-between;flex-wrap:wrap;gap:25px;
   background:linear-gradient(120deg,#fff,#dceaff);
 }
-
-.hero-text{
-  flex:1;
-  min-width:250px;
-}
-
-.hero h1{
-  font-size:48px;
-  margin-bottom:18px;
-}
-
-.hero h1 span{
-  color:#075be5;
-}
-
-.hero p{
-  font-size:19px;
-  color:#405477;
-  margin-bottom:25px;
-}
-
-.start{
-  display:inline-block;
-  background:#075be5;
-  color:white;
-  padding:15px 35px;
-  border-radius:30px;
-  text-decoration:none;
-  font-weight:bold;
-}
-
-.student{
-  font-size:130px;
-  text-align:center;
-  flex:1;
-  min-width:200px;
-}
-
+.hero-text{flex:1;min-width:250px}
+.hero h1{font-size:43px;margin-bottom:15px}
+.hero h1 span{color:#075be5}
+.hero p{font-size:18px;color:#405477;margin:20px 0}
+.student{font-size:110px;text-align:center;flex:1}
+.course-heading{text-align:center;margin:35px 10px 15px}
+.course-heading h2{color:#075be5}
 .course{
-  background:white;
-  margin:25px 3%;
-  padding:35px 25px;
-  border:2px solid #075be5;
-  border-radius:20px;
-  display:flex;
-  justify-content:space-around;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:20px;
-  box-shadow:0 5px 15px #0001;
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:18px;margin:20px 5%;
 }
-
 .subject{
-  text-align:center;
-  font-size:22px;
-  font-weight:bold;
+  background:white;text-align:center;padding:30px 15px;
+  border:2px solid #075be5;border-radius:18px;
+  box-shadow:0 5px 15px #0001;text-decoration:none;
+  color:#102653;font-size:22px;font-weight:bold;
+  transition:.2s;
 }
-
-.subject .symbol{
-  font-size:45px;
-  margin-bottom:8px;
-}
-
-.plus{
-  font-size:45px;
-  color:#075be5;
-  font-weight:bold;
-}
-
+.subject:hover{background:#e6f0ff;transform:translateY(-3px)}
+.symbol{font-size:48px;margin-bottom:12px}
+.subject small{display:block;font-size:13px;color:#52647e;margin-top:10px}
 .features{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:15px;
-  padding:45px 5%;
-  text-align:center;
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:15px;padding:40px 5%;text-align:center;
 }
-
-.feature{
-  background:white;
-  padding:22px 10px;
-  border-radius:12px;
-  font-weight:bold;
+.feature{background:white;padding:22px 10px;border-radius:12px;font-weight:bold}
+.feature div{font-size:32px;margin-bottom:10px}
+.vvi-section{padding:30px 5%;background:#f2f7ff;scroll-margin-top:15px}
+.vvi-title{text-align:center;color:#0756b5;margin-bottom:8px;font-size:28px}
+.vvi-subtitle{text-align:center;color:#52647e;margin-bottom:25px}
+.vvi-part{
+  background:white;padding:20px;margin:18px 0;
+  border-radius:14px;box-shadow:0 2px 10px #0001;
 }
-
-.feature div{
-  font-size:35px;
-  margin-bottom:10px;
+.vvi-part h3{
+  color:#0756b5;border-bottom:2px solid #dceaff;
+  padding-bottom:10px;margin-bottom:12px;
 }
-
-footer{
-  background:#092653;
-  color:white;
-  padding:25px 5%;
-  text-align:center;
+.vvi-part li{
+  padding:10px 5px;line-height:1.7;
+  border-bottom:1px solid #eee;font-size:16px;
 }
-
-footer a{
-  color:white;
-  margin:8px;
-  text-decoration:none;
+.back{
+  display:inline-block;margin:15px 0;padding:10px 17px;
+  background:#075be5;color:white;text-decoration:none;
+  border-radius:8px;font-weight:bold;
 }
-
+footer{background:#092653;color:white;padding:25px 5%;text-align:center}
+footer a{color:white;margin:8px;text-decoration:none}
 @media(max-width:700px){
-
-  header{
-    justify-content:center;
-    text-align:center;
-  }
-
-  nav{
-    justify-content:center;
-  }
-
-  .hero{
-    text-align:center;
-    padding:40px 5%;
-  }
-
-  .hero h1{
-    font-size:35px;
-  }
-
-  .student{
-    font-size:90px;
-  }
-
-  .course{
-    padding:30px 10px;
-  }
-
-  .features{
-    grid-template-columns:repeat(2,1fr);
-  }
-
+  header{justify-content:center;text-align:center}
+  nav{justify-content:center}
+  .hero{text-align:center;padding:40px 5%}
+  .hero h1{font-size:34px}
+  .student{font-size:80px}
+  .course{grid-template-columns:1fr}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .vvi-section{padding:25px 4%}
+  .vvi-part{padding:15px}
+  .vvi-part li{font-size:15px}
 }
 </style>
 </head>
 
-<style>
-.vvi-section {
-  padding: 25px 15px;
-  background: #f2f7ff;
-  font-family: Arial, sans-serif;
-}
-.vvi-section h2 {
-  text-align: center;
-  color: #0756b5;
-}
-.vvi-part {
-  background: white;
-  padding: 15px;
-  margin: 18px 0;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px #0001;
-}
-.vvi-part h3 {
-  color: #0756b5;
-  border-bottom: 2px solid #dceaff;
-  padding-bottom: 8px;
-}
-.vvi-part li {
-  padding: 9px 4px;
-  line-height: 1.6;
-  border-bottom: 1px solid #eee;
-}
-</style>
+<body>
+
+<header>
+  <div class="logo">SZ <span>10TH ACADEMY</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="login.html" class="login">Login / Register</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Welcome <span>Students!</span></h1>
+    <h2>Your Success is Our Mission</h2>
+    <p>Study Smart, Score High, Build a Bright Future.</p>
+    <a href="#courses" class="start">Explore Subjects →</a>
+  </div>
+  <div class="student">🎓📚</div>
+</section>
+
+<div class="course-heading" id="courses">
+  <h2>Our Courses</h2>
+  <p>Choose your subject and start preparation</p>
+</div>
+
+<section class="course">
+  <a href="#maths-vvi" class="subject">
+    <div class="symbol">➗</div>
+    Mathematics
+    <small>50 Important VVI Questions</small>
+    <small>Click to Study →</small>
+  </a>
+
+  <a href="#science-vvi" class="subject">
+    <div class="symbol">🧪</div>
+    Science
+    <small>45 Important VVI Questions</small>
+    <small>Click to Study →</small>
+  </a>
+</section>
+
+<section class="features" id="about">
+  <div class="feature"><div>📖</div>Easy Notes & Practice</div>
+  <div class="feature"><div>📝</div>Important Questions</div>
+  <div class="feature"><div>▶️</div>Concept Videos</div>
+  <div class="feature"><div>🎧</div>Student Support</div>
+</section>
+
+<!-- MATHEMATICS VVI QUESTIONS -->
+
+<section class="vvi-section" id="maths-vvi">
+  <h2 class="vvi-title">📘 Mathematics VVI Questions 2027</h2>
+  <p class="vvi-subtitle">Bihar Board Class 10 | NCERT Based Important Questions</p>
+  <a href="#courses" class="back">← Back to Subjects</a>
+
+  <div class="vvi-part">
+    <h3>अध्याय 1 – वास्तविक संख्याएँ</h3>
+    <ol>
+      <li>यूक्लिड विभाजन एल्गोरिथम से 135 और 225 का HCF ज्ञात कीजिए।</li>
+      <li>96 और 404 का HCF अभाज्य गुणनखंड विधि से ज्ञात कीजिए।</li>
+      <li>सिद्ध कीजिए कि √5 अपरिमेय संख्या है।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 2 – बहुपद</h3>
+    <ol start="4">
+      <li>x² − 7x + 12 के शून्यक ज्ञात कीजिए।</li>
+      <li>शून्यकों और गुणांकों के बीच संबंध लिखिए।</li>
+      <li>2x² − 5x + 3 के शून्यक ज्ञात कीजिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 3 – दो चर वाले रैखिक समीकरण युग्म</h3>
+    <ol start="7">
+      <li>हल कीजिए: x + y = 10, x − y = 2</li>
+      <li>हल कीजिए: 2x + 3y = 13, 3x + 2y = 12</li>
+      <li>दो रैखिक समीकरणों के हल की संख्या की शर्तें लिखिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 4 – द्विघात समीकरण</h3>
+    <ol start="10">
+      <li>x² − 5x + 6 = 0 हल कीजिए।</li>
+      <li>2x² − 7x + 3 = 0 हल कीजिए।</li>
+      <li>विविक्तकर के आधार पर मूलों की प्रकृति बताइए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 5 – समांतर श्रेणी</h3>
+    <ol start="13">
+      <li>AP: 3, 7, 11, 15 का 20वाँ पद ज्ञात कीजिए।</li>
+      <li>प्रथम 20 प्राकृतिक संख्याओं का योग ज्ञात कीजिए।</li>
+      <li>AP: 5, 9, 13, ... का प्रथम 15 पदों का योग ज्ञात कीजिए।</li>
+      <li>किसी AP का प्रथम पद 7 और सार्व अंतर 3 है। उसका 25वाँ पद ज्ञात कीजिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 6 – त्रिभुज</h3>
+    <ol start="17">
+      <li>मूल समानुपातिकता प्रमेय सिद्ध कीजिए।</li>
+      <li>पाइथागोरस प्रमेय सिद्ध कीजिए।</li>
+      <li>समरूप त्रिभुजों के क्षेत्रफलों का अनुपात ज्ञात करने का नियम लिखिए।</li>
+      <li>दो समरूप त्रिभुजों की संगत भुजाओं का अनुपात 3:5 है। क्षेत्रफलों का अनुपात ज्ञात कीजिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 7 – निर्देशांक ज्यामिति</h3>
+    <ol start="21">
+      <li>बिंदुओं (2, 3) और (5, 7) के बीच दूरी ज्ञात कीजिए।</li>
+      <li>बिंदुओं (4, 6) और (2, 4) का मध्यबिंदु ज्ञात कीजिए।</li>
+      <li>बिंदुओं (1, 2), (3, 4) और (5, 6) से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 8 – त्रिकोणमिति</h3>
+    <ol start="24">
+      <li>सिद्ध कीजिए: sin² A + cos² A = 1</li>
+      <li>sin 30° + cos 60° का मान ज्ञात कीजिए।</li>
+      <li>tan 45° + sin 30° का मान ज्ञात कीजिए।</li>
+      <li>यदि tan A = 3/4, तो sin A और cos A ज्ञात कीजिए।</li>
+      <li>सिद्ध कीजिए: (1 − cos A)(1 + cos A) = sin² A</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 9 – त्रिकोणमिति के अनुप्रयोग</h3>
+    <ol start="29">
+      <li>20 मीटर दूर स्थित मीनार के शीर्ष का उन्नयन कोण 45° है। मीनार की ऊँचाई ज्ञात कीजिए।</li>
+      <li>उन्नयन कोण और अवनमन कोण की परिभाषा लिखिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 10 – वृत्त</h3>
+    <ol start="31">
+      <li>सिद्ध कीजिए कि स्पर्श बिंदु पर त्रिज्या स्पर्श रेखा पर लंब होती है।</li>
+      <li>सिद्ध कीजिए कि बाहरी बिंदु से खींची गई दोनों स्पर्श रेखाओं की लंबाइयाँ बराबर होती हैं।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 11 – रचनाएँ</h3>
+    <ol start="33">
+      <li>6 cm के रेखाखंड को 2:3 के अनुपात में विभाजित करने की रचना कीजिए।</li>
+      <li>वृत्त के बाहरी बिंदु से दो स्पर्श रेखाएँ खींचने की रचना कीजिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 12 – वृत्तों से संबंधित क्षेत्रफल</h3>
+    <ol start="35">
+      <li>7 cm त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए।</li>
+      <li>14 cm त्रिज्या वाले वृत्त के 90° त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए।</li>
+      <li>14 cm त्रिज्या वाले वृत्त की परिधि ज्ञात कीजिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 13 – पृष्ठीय क्षेत्रफल और आयतन</h3>
+    <ol start="38">
+      <li>7 cm त्रिज्या और 24 cm ऊँचाई वाले शंकु की तिर्यक ऊँचाई ज्ञात कीजिए।</li>
+      <li>घन और घनाभ के आयतन के सूत्र लिखिए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 14 – सांख्यिकी</h3>
+    <ol start="40">
+      <li>2, 4, 6, 8, 10 का माध्य ज्ञात कीजिए।</li>
+      <li>3, 5, 7, 9, 11 की माध्यिका ज्ञात कीजिए।</li>
+      <li>2, 3, 3, 4, 5, 3, 6 का बहुलक ज्ञात कीजिए।</li>
+      <li>वर्गीकृत आँकड़ों का माध्य ज्ञात करने की विधि समझाइए।</li>
+    </ol>
+  </div>
+
+  <div class="vvi-part">
+    <h3>अध्याय 15 – प्रायिकता</h3>
+    <ol start="44">
+      <li>एक पासा फेंकने पर विषम संख्या आने की प्रायिकता ज्ञात कीजिए।</li>
+      <li>एक सिक्का दो बार उछालने पर दोनों बार चित आने की प्रायिकता ज्ञात कीजिए।</li>
+      <li>एक पासा फेंकने पर 4 से बड़ी संख्या आने की प्रायिकता ज्ञात कीजिए।</li>
+      <li>निश्चित और असंभव घटना की प्रायिकता लिखिए।</li>
+      <li>एक थैले में 5 लाल और 3 नीली गेंदें हैं। लाल गेंद निकलने की प्रायिकता ज्ञात कीजिए।</li>
+    </ol>
+  </div>
+</section>
+
+<!-- SCIENCE VVI QUESTIONS -->
 
 <section class="vvi-section" id="science-vvi">
-  <h2>Science VVI Questions 2027</h2>
-  <p style="text-align:center">
-    Bihar Board Class 10 | Important Questions
-  </p>
+  <h2 class="vvi-title">🔬 Science VVI Questions 2027</h2>
+  <p class="vvi-subtitle">Bihar Board Class 10 | Physics, Chemistry & Biology</p>
+  <a href="#courses" class="back">← Back to Subjects</a>
 
   <div class="vvi-part">
     <h3>भाग 1 – भौतिक विज्ञान (Physics)</h3>
     <ol>
       <li>ओम का नियम लिखिए तथा इसका गणितीय सूत्र दीजिए।</li>
       <li>विद्युत प्रतिरोध किन-किन कारकों पर निर्भर करता है?</li>
-      <li>श्रेणिक्रम और समानांतर क्रम में प्रतिरोधों के संयोजन में अंतर लिखिए।</li>
+      <li>श्रेणीक्रम और समानांतर क्रम में प्रतिरोधों के संयोजन में अंतर लिखिए।</li>
       <li>विद्युत शक्ति क्या है? इसका SI मात्रक लिखिए।</li>
       <li>विद्युत मोटर का सिद्धांत, संरचना एवं कार्यविधि समझाइए।</li>
       <li>विद्युत जनित्र का सिद्धांत एवं कार्यविधि लिखिए।</li>
@@ -306,115 +363,12 @@ footer a{
   </div>
 </section>
 
-<body>
-
-<header>
-
-  <div class="logo">
-    SZ <span>10TH ACADEMY</span>
-  </div>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#courses">Courses</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <a href="login.html" class="login">
-    Login / Register
-  </a>
-
-</header>
-
-<section class="hero" id="home">
-
-  <div class="hero-text">
-
-    <h1>
-      Welcome <span>Students!</span>
-    </h1>
-
-    <h2>Your Success is Our Mission</h2>
-
-    <br>
-
-    <p>
-      Study Smart, Score High, Build a Bright Future.
-    </p>
-
-    <a href="#courses" class="start">
-      Get Started →
-    </a>
-
-  </div>
-
-  <div class="student">
-    🎓📚
-  </div>
-
-</section>
-
-<section class="course" id="courses">
-
-  <div class="subject">
-
-    <div class="symbol">➗</div>
-
-    Mathematics
-
-  </div>
-
-  <div class="plus">+</div>
-
-  <div class="subject">
-
-    <div class="symbol">🧪</div>
-
-    Science
-
-  </div>
-
-</section>
-
-<section class="features" id="about">
-
-  <div class="feature">
-    <div>📖</div>
-    Easy Notes & Practice
-  </div>
-
-  <div class="feature">
-    <div>📝</div>
-    Online Tests & Quizzes
-  </div>
-
-  <div class="feature">
-    <div>▶️</div>
-    Concept Videos
-  </div>
-
-  <div class="feature">
-    <div>🎧</div>
-    Student Support
-  </div>
-
-</section>
-
 <footer id="contact">
-
-  <p>
-    © 2026 SZ 10TH ACADEMY. All Rights Reserved.
-  </p>
-
+  <p>© 2026 SZ 10TH ACADEMY. All Rights Reserved.</p>
   <br>
-
   <a href="#about">About Us</a> |
-
   <a href="#contact">Contact Us</a> |
-
   <a href="#">Privacy Policy</a>
-
 </footer>
 
 </body>
