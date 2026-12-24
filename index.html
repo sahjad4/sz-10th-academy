@@ -4,372 +4,551 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SZ 10TH ACADEMY</title>
-
+<title>SZ 10TH ACADEMY - 2027</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,"Noto Sans Devanagari",sans-serif;
-  background:#f3f7ff;color:#102653;
-}
-header{
-  background:white;padding:15px 5%;display:flex;
-  justify-content:space-between;align-items:center;
-  flex-wrap:wrap;gap:15px;border-bottom:3px solid #075be5;
-}
-.logo{font-size:24px;font-weight:bold;color:#075be5}
-.logo span{color:#111}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{text-decoration:none;color:#102653;font-weight:bold}
-.login,.start{
-  background:#075be5;color:white;padding:12px 18px;
-  border-radius:10px;text-decoration:none;font-weight:bold;
-}
-.hero{
-  padding:60px 7%;display:flex;align-items:center;
-  justify-content:space-between;flex-wrap:wrap;gap:25px;
-  background:linear-gradient(120deg,#fff,#dceaff);
-}
-.hero-text{flex:1;min-width:250px}
-.hero h1{font-size:43px;margin-bottom:15px}
-.hero h1 span{color:#075be5}
-.hero p{font-size:18px;color:#405477;margin:20px 0}
-.student{font-size:110px;text-align:center;flex:1}
-.course-heading{text-align:center;margin:35px 10px 15px}
-.course-heading h2{color:#075be5}
-.course{
-  display:grid;grid-template-columns:repeat(2,1fr);
-  gap:18px;margin:20px 5%;
-}
-.subject{
-  background:white;text-align:center;padding:30px 15px;
-  border:2px solid #075be5;border-radius:18px;
-  box-shadow:0 5px 15px #0001;text-decoration:none;
-  color:#102653;font-size:22px;font-weight:bold;
-  transition:.2s;
-}
-.subject:hover{background:#e6f0ff;transform:translateY(-3px)}
-.symbol{font-size:48px;margin-bottom:12px}
-.subject small{display:block;font-size:13px;color:#52647e;margin-top:10px}
-.features{
-  display:grid;grid-template-columns:repeat(4,1fr);
-  gap:15px;padding:40px 5%;text-align:center;
-}
-.feature{background:white;padding:22px 10px;border-radius:12px;font-weight:bold}
-.feature div{font-size:32px;margin-bottom:10px}
-.vvi-section{padding:30px 5%;background:#f2f7ff;scroll-margin-top:15px}
-.vvi-title{text-align:center;color:#0756b5;margin-bottom:8px;font-size:28px}
-.vvi-subtitle{text-align:center;color:#52647e;margin-bottom:25px}
-.vvi-part{
-  background:white;padding:20px;margin:18px 0;
-  border-radius:14px;box-shadow:0 2px 10px #0001;
-}
-.vvi-part h3{
-  color:#0756b5;border-bottom:2px solid #dceaff;
-  padding-bottom:10px;margin-bottom:12px;
-}
-.vvi-part li{
-  padding:10px 5px;line-height:1.7;
-  border-bottom:1px solid #eee;font-size:16px;
-}
-.back{
-  display:inline-block;margin:15px 0;padding:10px 17px;
-  background:#075be5;color:white;text-decoration:none;
-  border-radius:8px;font-weight:bold;
-}
-footer{background:#092653;color:white;padding:25px 5%;text-align:center}
-footer a{color:white;margin:8px;text-decoration:none}
-@media(max-width:700px){
-  header{justify-content:center;text-align:center}
-  nav{justify-content:center}
-  .hero{text-align:center;padding:40px 5%}
-  .hero h1{font-size:34px}
-  .student{font-size:80px}
-  .course{grid-template-columns:1fr}
-  .features{grid-template-columns:repeat(2,1fr)}
-  .vvi-section{padding:25px 4%}
-  .vvi-part{padding:15px}
-  .vvi-part li{font-size:15px}
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f2f5fb;color:#17233d;padding-bottom:75px}
+header{background:white;padding:14px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px #0001;position:sticky;top:0;z-index:5}
+.logo{font-size:20px;font-weight:bold;color:#075be5}
+.logo span{color:#17233d}
+.menu{font-size:24px;color:#075be5}
+.profile{background:white;padding:15px;display:flex;align-items:center;gap:13px}
+.profile img{height:65px;width:65px;border-radius:50%;object-fit:cover;border:3px solid #075be5}
+.profile h3{font-size:16px}
+.profile p{font-size:12px;color:#68758a;margin-top:5px}
+.banner{margin:14px;padding:24px 18px;border-radius:16px;color:white;background:linear-gradient(130deg,#062d7c,#0878f9)}
+.banner h1{font-size:25px;margin-bottom:9px}
+.banner p{line-height:1.6;font-size:14px}
+.btn{display:inline-block;background:#075be5;color:white;border:0;border-radius:8px;padding:12px 16px;text-decoration:none;font-weight:bold;cursor:pointer;margin-top:10px}
+.banner .btn{background:white;color:#075be5}
+.heading{font-size:19px;padding:17px 14px 5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:12px}
+.card{background:white;min-height:105px;border-radius:12px;box-shadow:0 2px 8px #0001;text-align:center;text-decoration:none;color:#17233d;padding:13px 5px;font-size:13px;font-weight:bold;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #edf0f5}
+.card span{font-size:32px;margin-bottom:9px}
+.section{background:white;margin:13px;padding:16px;border-radius:13px;box-shadow:0 2px 8px #0001}
+.section h2{color:#075be5;font-size:19px;margin-bottom:10px}
+.section p{font-size:14px;line-height:1.6;color:#596579}
+.action{display:block;background:#075be5;color:white;padding:12px;text-align:center;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:10px}
+.small-action{background:#eaf2ff;color:#075be5;border:1px solid #cbdcff;padding:10px;border-radius:8px;font-weight:bold;cursor:pointer;margin:4px}
+.hidden{display:none!important}
+#quizArea{margin:13px;background:white;padding:15px;border-radius:12px}
+.question{padding:13px 0;border-bottom:1px solid #eee}
+.question h4{font-size:15px;line-height:1.6;margin-bottom:10px}
+.option{display:block;padding:10px;margin:7px 0;background:#f3f6fc;border-radius:8px;font-size:14px;cursor:pointer}
+.option input{margin-right:8px}
+.result{background:#e8f5e9;padding:15px;border-radius:10px;margin-top:15px;line-height:1.8}
+.subject-list li{padding:9px 4px;line-height:1.6;border-bottom:1px solid #eee;font-size:14px}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:white;height:65px;display:flex;justify-content:space-around;align-items:center;box-shadow:0 -2px 10px #0002;z-index:9}
+.bottom a{text-decoration:none;text-align:center;color:#657187;font-size:11px}
+.bottom span{display:block;font-size:21px;margin-bottom:3px}
+footer{background:#092653;color:white;text-align:center;padding:22px;font-size:13px;margin-top:20px}
+input[type=text]{padding:10px;border:1px solid #ccd5e5;border-radius:7px;width:100%;margin:8px 0}
+@media(min-width:700px){body{max-width:850px;margin:auto}.grid{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">SZ <span>10TH ACADEMY</span></div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#courses">Courses</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <a href="login.html" class="login">Login / Register</a>
+ <div class="logo">SZ <span>10TH ACADEMY</span></div>
+ <div class="menu">☰</div>
 </header>
 
-<section class="hero" id="home">
-  <div class="hero-text">
-    <h1>Welcome <span>Students!</span></h1>
-    <h2>Your Success is Our Mission</h2>
-    <p>Study Smart, Score High, Build a Bright Future.</p>
-    <a href="#courses" class="start">Explore Subjects →</a>
-  </div>
-  <div class="student">🎓📚</div>
-</section>
-
-<div class="course-heading" id="courses">
-  <h2>Our Courses</h2>
-  <p>Choose your subject and start preparation</p>
+<div class="profile">
+ <img src="profile.jpg" alt="Teacher">
+ <div>
+  <h3>Welcome to SZ 10TH ACADEMY</h3>
+  <p>Bihar Board Class 10 | Session 2027</p>
+ </div>
 </div>
 
-<section class="course">
-  <a href="#maths-vvi" class="subject">
-    <div class="symbol">➗</div>
-    Mathematics
-    <small>50 Important VVI Questions</small>
-    <small>Click to Study →</small>
-  </a>
-
-  <a href="#science-vvi" class="subject">
-    <div class="symbol">🧪</div>
-    Science
-    <small>45 Important VVI Questions</small>
-    <small>Click to Study →</small>
-  </a>
+<section class="banner">
+ <h1>मंजिल बैच 2027 🎯</h1>
+ <p>Study Smart, Score High!<br>Maths और Science की तैयारी एक ही जगह।</p>
+ <a class="btn" href="#dashboard">Start Learning →</a>
 </section>
 
-<section class="features" id="about">
-  <div class="feature"><div>📖</div>Easy Notes & Practice</div>
-  <div class="feature"><div>📝</div>Important Questions</div>
-  <div class="feature"><div>▶️</div>Concept Videos</div>
-  <div class="feature"><div>🎧</div>Student Support</div>
+<h2 class="heading" id="dashboard">📚 Study Dashboard</h2>
+<div class="grid">
+ <a class="card" href="#math"><span>➗</span>Mathematics</a>
+ <a class="card" href="#science"><span>🧪</span>Science</a>
+ <a class="card" href="#testMenu"><span>📝</span>Online Tests</a>
+ <a class="card" href="#mathObjective"><span>📘</span>Maths Objective</a>
+ <a class="card" href="#scienceObjective"><span>🔬</span>Science Objective</a>
+ <a class="card" href="#notes"><span>📄</span>Free Notes</a>
+ <a class="card" href="#vviMath"><span>⭐</span>Maths VVI</a>
+ <a class="card" href="#vviScience"><span>🌟</span>Science VVI</a>
+ <a class="card" href="#downloads"><span>⬇️</span>Downloads</a>
+ <a class="card" href="#about"><span>🎓</span>About Academy</a>
+ <a class="card" href="#contact"><span>💬</span>Contact</a>
+ <a class="card" href="#testMenu"><span>🏆</span>Test Series</a>
+</div>
+
+<section class="section" id="math">
+ <h2>➗ Mathematics VVI 2027</h2>
+ <p>Class 10 गणित के महत्वपूर्ण अध्याय और अभ्यास।</p>
+ <a class="action" href="#mathObjective">100 Maths Objective खोलें</a>
 </section>
 
-<!-- MATHEMATICS VVI QUESTIONS -->
-
-<section class="vvi-section" id="maths-vvi">
-  <h2 class="vvi-title">📘 Mathematics VVI Questions 2027</h2>
-  <p class="vvi-subtitle">Bihar Board Class 10 | NCERT Based Important Questions</p>
-  <a href="#courses" class="back">← Back to Subjects</a>
-
-  <div class="vvi-part">
-    <h3>अध्याय 1 – वास्तविक संख्याएँ</h3>
-    <ol>
-      <li>यूक्लिड विभाजन एल्गोरिथम से 135 और 225 का HCF ज्ञात कीजिए।</li>
-      <li>96 और 404 का HCF अभाज्य गुणनखंड विधि से ज्ञात कीजिए।</li>
-      <li>सिद्ध कीजिए कि √5 अपरिमेय संख्या है।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 2 – बहुपद</h3>
-    <ol start="4">
-      <li>x² − 7x + 12 के शून्यक ज्ञात कीजिए।</li>
-      <li>शून्यकों और गुणांकों के बीच संबंध लिखिए।</li>
-      <li>2x² − 5x + 3 के शून्यक ज्ञात कीजिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 3 – दो चर वाले रैखिक समीकरण युग्म</h3>
-    <ol start="7">
-      <li>हल कीजिए: x + y = 10, x − y = 2</li>
-      <li>हल कीजिए: 2x + 3y = 13, 3x + 2y = 12</li>
-      <li>दो रैखिक समीकरणों के हल की संख्या की शर्तें लिखिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 4 – द्विघात समीकरण</h3>
-    <ol start="10">
-      <li>x² − 5x + 6 = 0 हल कीजिए।</li>
-      <li>2x² − 7x + 3 = 0 हल कीजिए।</li>
-      <li>विविक्तकर के आधार पर मूलों की प्रकृति बताइए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 5 – समांतर श्रेणी</h3>
-    <ol start="13">
-      <li>AP: 3, 7, 11, 15 का 20वाँ पद ज्ञात कीजिए।</li>
-      <li>प्रथम 20 प्राकृतिक संख्याओं का योग ज्ञात कीजिए।</li>
-      <li>AP: 5, 9, 13, ... का प्रथम 15 पदों का योग ज्ञात कीजिए।</li>
-      <li>किसी AP का प्रथम पद 7 और सार्व अंतर 3 है। उसका 25वाँ पद ज्ञात कीजिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 6 – त्रिभुज</h3>
-    <ol start="17">
-      <li>मूल समानुपातिकता प्रमेय सिद्ध कीजिए।</li>
-      <li>पाइथागोरस प्रमेय सिद्ध कीजिए।</li>
-      <li>समरूप त्रिभुजों के क्षेत्रफलों का अनुपात ज्ञात करने का नियम लिखिए।</li>
-      <li>दो समरूप त्रिभुजों की संगत भुजाओं का अनुपात 3:5 है। क्षेत्रफलों का अनुपात ज्ञात कीजिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 7 – निर्देशांक ज्यामिति</h3>
-    <ol start="21">
-      <li>बिंदुओं (2, 3) और (5, 7) के बीच दूरी ज्ञात कीजिए।</li>
-      <li>बिंदुओं (4, 6) और (2, 4) का मध्यबिंदु ज्ञात कीजिए।</li>
-      <li>बिंदुओं (1, 2), (3, 4) और (5, 6) से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 8 – त्रिकोणमिति</h3>
-    <ol start="24">
-      <li>सिद्ध कीजिए: sin² A + cos² A = 1</li>
-      <li>sin 30° + cos 60° का मान ज्ञात कीजिए।</li>
-      <li>tan 45° + sin 30° का मान ज्ञात कीजिए।</li>
-      <li>यदि tan A = 3/4, तो sin A और cos A ज्ञात कीजिए।</li>
-      <li>सिद्ध कीजिए: (1 − cos A)(1 + cos A) = sin² A</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 9 – त्रिकोणमिति के अनुप्रयोग</h3>
-    <ol start="29">
-      <li>20 मीटर दूर स्थित मीनार के शीर्ष का उन्नयन कोण 45° है। मीनार की ऊँचाई ज्ञात कीजिए।</li>
-      <li>उन्नयन कोण और अवनमन कोण की परिभाषा लिखिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 10 – वृत्त</h3>
-    <ol start="31">
-      <li>सिद्ध कीजिए कि स्पर्श बिंदु पर त्रिज्या स्पर्श रेखा पर लंब होती है।</li>
-      <li>सिद्ध कीजिए कि बाहरी बिंदु से खींची गई दोनों स्पर्श रेखाओं की लंबाइयाँ बराबर होती हैं।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 11 – रचनाएँ</h3>
-    <ol start="33">
-      <li>6 cm के रेखाखंड को 2:3 के अनुपात में विभाजित करने की रचना कीजिए।</li>
-      <li>वृत्त के बाहरी बिंदु से दो स्पर्श रेखाएँ खींचने की रचना कीजिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 12 – वृत्तों से संबंधित क्षेत्रफल</h3>
-    <ol start="35">
-      <li>7 cm त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए।</li>
-      <li>14 cm त्रिज्या वाले वृत्त के 90° त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए।</li>
-      <li>14 cm त्रिज्या वाले वृत्त की परिधि ज्ञात कीजिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 13 – पृष्ठीय क्षेत्रफल और आयतन</h3>
-    <ol start="38">
-      <li>7 cm त्रिज्या और 24 cm ऊँचाई वाले शंकु की तिर्यक ऊँचाई ज्ञात कीजिए।</li>
-      <li>घन और घनाभ के आयतन के सूत्र लिखिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 14 – सांख्यिकी</h3>
-    <ol start="40">
-      <li>2, 4, 6, 8, 10 का माध्य ज्ञात कीजिए।</li>
-      <li>3, 5, 7, 9, 11 की माध्यिका ज्ञात कीजिए।</li>
-      <li>2, 3, 3, 4, 5, 3, 6 का बहुलक ज्ञात कीजिए।</li>
-      <li>वर्गीकृत आँकड़ों का माध्य ज्ञात करने की विधि समझाइए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>अध्याय 15 – प्रायिकता</h3>
-    <ol start="44">
-      <li>एक पासा फेंकने पर विषम संख्या आने की प्रायिकता ज्ञात कीजिए।</li>
-      <li>एक सिक्का दो बार उछालने पर दोनों बार चित आने की प्रायिकता ज्ञात कीजिए।</li>
-      <li>एक पासा फेंकने पर 4 से बड़ी संख्या आने की प्रायिकता ज्ञात कीजिए।</li>
-      <li>निश्चित और असंभव घटना की प्रायिकता लिखिए।</li>
-      <li>एक थैले में 5 लाल और 3 नीली गेंदें हैं। लाल गेंद निकलने की प्रायिकता ज्ञात कीजिए।</li>
-    </ol>
-  </div>
+<section class="section" id="science">
+ <h2>🧪 Science VVI 2027</h2>
+ <p>Physics, Chemistry और Biology के महत्वपूर्ण प्रश्न।</p>
+ <a class="action" href="#scienceObjective">100 Science Objective खोलें</a>
 </section>
 
-<!-- SCIENCE VVI QUESTIONS -->
-
-<section class="vvi-section" id="science-vvi">
-  <h2 class="vvi-title">🔬 Science VVI Questions 2027</h2>
-  <p class="vvi-subtitle">Bihar Board Class 10 | Physics, Chemistry & Biology</p>
-  <a href="#courses" class="back">← Back to Subjects</a>
-
-  <div class="vvi-part">
-    <h3>भाग 1 – भौतिक विज्ञान (Physics)</h3>
-    <ol>
-      <li>ओम का नियम लिखिए तथा इसका गणितीय सूत्र दीजिए।</li>
-      <li>विद्युत प्रतिरोध किन-किन कारकों पर निर्भर करता है?</li>
-      <li>श्रेणीक्रम और समानांतर क्रम में प्रतिरोधों के संयोजन में अंतर लिखिए।</li>
-      <li>विद्युत शक्ति क्या है? इसका SI मात्रक लिखिए।</li>
-      <li>विद्युत मोटर का सिद्धांत, संरचना एवं कार्यविधि समझाइए।</li>
-      <li>विद्युत जनित्र का सिद्धांत एवं कार्यविधि लिखिए।</li>
-      <li>मानव नेत्र का नामांकित चित्र बनाकर इसकी कार्यविधि समझाइए।</li>
-      <li>निकट दृष्टिदोष और दूर दृष्टिदोष क्या हैं? इनके निवारण लिखिए।</li>
-      <li>प्रकाश के अपवर्तन के नियम लिखिए।</li>
-      <li>अवतल दर्पण के उपयोग लिखिए।</li>
-      <li>श्वेत प्रकाश का वर्ण-विक्षेपण क्या है?</li>
-      <li>आकाश नीला क्यों दिखाई देता है?</li>
-      <li>विद्युत धारा और विभवांतर में संबंध लिखिए।</li>
-      <li>फ्यूज तार का क्या कार्य है?</li>
-      <li>नवीकरणीय और अनवीकरणीय ऊर्जा स्रोतों में अंतर लिखिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>भाग 2 – रसायन विज्ञान (Chemistry)</h3>
-    <ol start="16">
-      <li>रासायनिक अभिक्रिया किसे कहते हैं? उदाहरण सहित समझाइए।</li>
-      <li>संयोजन और वियोजन अभिक्रिया में अंतर लिखिए।</li>
-      <li>ऑक्सीकरण और अपचयन क्या हैं?</li>
-      <li>रासायनिक समीकरण को संतुलित क्यों किया जाता है?</li>
-      <li>अम्ल, क्षार और लवण की परिभाषा लिखिए।</li>
-      <li>pH स्केल क्या है? इसका महत्व लिखिए।</li>
-      <li>बेकिंग सोडा का रासायनिक नाम, सूत्र एवं उपयोग लिखिए।</li>
-      <li>धोने का सोडा क्या है? इसके उपयोग लिखिए।</li>
-      <li>प्लास्टर ऑफ पेरिस कैसे बनाया जाता है? इसके उपयोग लिखिए।</li>
-      <li>धातु और अधातु में अंतर लिखिए।</li>
-      <li>आयनिक यौगिकों के गुण लिखिए।</li>
-      <li>संक्षारण क्या है? इससे बचाव के उपाय लिखिए।</li>
-      <li>कार्बन की चतु:संयोजकता क्या है?</li>
-      <li>साबुन और अपमार्जक में अंतर लिखिए।</li>
-      <li>आधुनिक आवर्त नियम लिखिए।</li>
-    </ol>
-  </div>
-
-  <div class="vvi-part">
-    <h3>भाग 3 – जीव विज्ञान (Biology)</h3>
-    <ol start="31">
-      <li>प्रकाश संश्लेषण क्या है? इसका रासायनिक समीकरण लिखिए।</li>
-      <li>मानव पाचन तंत्र का नामांकित चित्र बनाकर वर्णन कीजिए।</li>
-      <li>मानव हृदय की संरचना एवं कार्य समझाइए।</li>
-      <li>मानव श्वसन तंत्र का नामांकित चित्र बनाइए।</li>
-      <li>नेफ्रॉन की संरचना एवं कार्य समझाइए।</li>
-      <li>धमनी और शिरा में अंतर लिखिए।</li>
-      <li>प्रतिवर्ती क्रिया क्या है? प्रतिवर्ती चाप का चित्र बनाइए।</li>
-      <li>मानव मस्तिष्क के प्रमुख भागों के नाम एवं कार्य लिखिए।</li>
-      <li>मानव में प्रजनन की प्रक्रिया समझाइए।</li>
-      <li>मेंडल के प्रयोग का वर्णन कीजिए।</li>
-      <li>मानव में लिंग निर्धारण कैसे होता है?</li>
-      <li>हार्मोन क्या हैं? इंसुलिन का कार्य लिखिए।</li>
-      <li>खाद्य श्रृंखला क्या है? उदाहरण दीजिए।</li>
-      <li>जैव निम्नीकरणीय और अजैव निम्नीकरणीय पदार्थों में अंतर लिखिए।</li>
-      <li>पर्यावरण में ओजोन परत का महत्व लिखिए।</li>
-    </ol>
-  </div>
+<section class="section" id="mathObjective">
+ <h2>📘 Maths Objective Bank – 100 Questions</h2>
+ <p>सभी 100 प्रश्नों का अभ्यास करें। नीचे दिए गए टेस्ट में इन्हीं प्रश्नों से पाँच सेट बनाए गए हैं।</p>
+ <button class="btn" onclick="startFull('math')">100 प्रश्नों की Practice शुरू करें</button>
 </section>
 
-<footer id="contact">
-  <p>© 2026 SZ 10TH ACADEMY. All Rights Reserved.</p>
-  <br>
-  <a href="#about">About Us</a> |
-  <a href="#contact">Contact Us</a> |
-  <a href="#">Privacy Policy</a>
+<section class="section" id="scienceObjective">
+ <h2>🔬 Science Objective Bank – 100 Questions</h2>
+ <p>Physics, Chemistry और Biology के 100 अभ्यास प्रश्न।</p>
+ <button class="btn" onclick="startFull('science')">100 प्रश्नों की Practice शुरू करें</button>
+</section>
+
+<section class="section" id="testMenu">
+ <h2>📝 Online Test Series 2027</h2>
+ <p>हर टेस्ट में 20 Objective Questions होंगे। Maths और Science दोनों के पाँच-पाँच सेट हैं। टेस्ट पूरा करने के बाद अपना स्कोर देख सकते हैं।</p>
+ <h3 style="margin-top:15px">➗ Maths Test Sets</h3>
+ <div id="mathButtons"></div>
+ <h3 style="margin-top:18px">🧪 Science Test Sets</h3>
+ <div id="scienceButtons"></div>
+</section>
+
+<div id="quizArea" class="hidden">
+ <h2 id="quizTitle" style="color:#075be5"></h2>
+ <p id="quizInfo" style="margin:10px 0;color:#657187"></p>
+ <form id="quizForm"></form>
+ <button class="btn" id="submitBtn" onclick="submitQuiz()">Submit Test</button>
+ <div id="quizResult"></div>
+ <button class="small-action" onclick="closeQuiz()">Close Test</button>
+</div>
+
+<section class="section" id="vviMath">
+ <h2>⭐ Maths Subjective VVI Questions</h2>
+ <ol class="subject-list">
+  <li>यूक्लिड विभाजन एल्गोरिथ्म से 135 और 225 का HCF ज्ञात कीजिए।</li>
+  <li>96 और 404 का HCF अभाज्य गुणनखंड विधि से ज्ञात कीजिए।</li>
+  <li>सिद्ध कीजिए कि √5 अपरिमेय संख्या है।</li>
+  <li>x² − 7x + 12 के शून्यक ज्ञात कीजिए।</li>
+  <li>शून्यकों और गुणांकों के बीच संबंध लिखिए।</li>
+  <li>2x² − 5x + 3 के शून्यक ज्ञात कीजिए।</li>
+  <li>x + y = 10 और x − y = 2 हल कीजिए।</li>
+  <li>2x + 3y = 13 और 3x + 2y = 12 हल कीजिए।</li>
+  <li>दो रैखिक समीकरणों के हल की संख्या की शर्तें लिखिए।</li>
+  <li>x² − 5x + 6 = 0 हल कीजिए।</li>
+  <li>2x² − 7x + 3 = 0 हल कीजिए।</li>
+  <li>विविक्तकर के आधार पर मूलों की प्रकृति बताइए।</li>
+  <li>AP: 3, 7, 11, 15 का 20वाँ पद ज्ञात कीजिए।</li>
+  <li>प्रथम 20 प्राकृतिक संख्याओं का योग ज्ञात कीजिए।</li>
+  <li>AP: 5, 9, 13 का प्रथम 15 पदों का योग ज्ञात कीजिए।</li>
+  <li>प्रथम पद 7 और सार्व अंतर 3 हो तो 25वाँ पद ज्ञात कीजिए।</li>
+  <li>मूल समानुपातिकता प्रमेय सिद्ध कीजिए।</li>
+  <li>पाइथागोरस प्रमेय सिद्ध कीजिए।</li>
+  <li>समरूप त्रिभुजों के क्षेत्रफलों का अनुपात लिखिए।</li>
+  <li>समरूप त्रिभुजों की संगत भुजाओं का अनुपात 3:5 हो तो क्षेत्रफलों का अनुपात ज्ञात कीजिए।</li>
+  <li>बिंदुओं (2,3) और (5,7) के बीच दूरी ज्ञात कीजिए।</li>
+  <li>बिंदुओं (4,6) और (2,4) का मध्यबिंदु ज्ञात कीजिए।</li>
+  <li>बिंदुओं (1,2), (3,4), (5,6) से बने त्रिभुज का क्षेत्रफल ज्ञात कीजिए।</li>
+  <li>सिद्ध कीजिए: sin²A + cos²A = 1</li>
+  <li>sin 30° + cos 60° का मान ज्ञात कीजिए।</li>
+  <li>tan 45° + sin 30° का मान ज्ञात कीजिए।</li>
+  <li>यदि tan A = 3/4 तो sin A और cos A ज्ञात कीजिए।</li>
+  <li>सिद्ध कीजिए: (1 − cos A)(1 + cos A) = sin²A</li>
+  <li>20 मीटर दूर स्थित मीनार के शीर्ष का उन्नयन कोण 45° है। ऊँचाई ज्ञात कीजिए।</li>
+  <li>उन्नयन कोण और अवनमन कोण की परिभाषा लिखिए।</li>
+  <li>सिद्ध कीजिए कि स्पर्श बिंदु पर त्रिज्या स्पर्श रेखा पर लंब होती है।</li>
+  <li>बाहरी बिंदु से खींची गई दोनों स्पर्श रेखाएँ बराबर होती हैं, सिद्ध कीजिए।</li>
+  <li>6 cm के रेखाखंड को 2:3 के अनुपात में विभाजित कीजिए।</li>
+  <li>वृत्त के बाहरी बिंदु से दो स्पर्श रेखाएँ खींचने की रचना कीजिए।</li>
+  <li>7 cm त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए।</li>
+  <li>14 cm त्रिज्या वाले वृत्त के 90° त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए।</li>
+  <li>14 cm त्रिज्या वाले वृत्त की परिधि ज्ञात कीजिए।</li>
+  <li>शंकु की तिर्यक ऊँचाई ज्ञात करने का सूत्र लिखिए।</li>
+  <li>घन और घनाभ के आयतन के सूत्र लिखिए।</li>
+  <li>2, 4, 6, 8, 10 का माध्य ज्ञात कीजिए।</li>
+  <li>3, 5, 7, 9, 11 की माध्यिका ज्ञात कीजिए।</li>
+  <li>2, 3, 3, 4, 5, 3, 6 का बहुलक ज्ञात कीजिए।</li>
+  <li>वर्गीकृत आँकड़ों का माध्य ज्ञात करने की विधि समझाइए।</li>
+  <li>एक पासा फेंकने पर विषम संख्या आने की प्रायिकता ज्ञात कीजिए।</li>
+  <li>एक सिक्का दो बार उछालने पर दोनों बार चित आने की प्रायिकता ज्ञात कीजिए।</li>
+  <li>एक पासा फेंकने पर 4 से बड़ी संख्या आने की प्रायिकता ज्ञात कीजिए।</li>
+  <li>निश्चित और असंभव घटना की प्रायिकता लिखिए।</li>
+  <li>एक थैले में 5 लाल और 3 नीली गेंदें हैं। लाल गेंद निकलने की प्रायिकता ज्ञात कीजिए।</li>
+ </ol>
+</section>
+
+<section class="section" id="vviScience">
+ <h2>🌟 Science Subjective VVI Questions</h2>
+ <ol class="subject-list">
+  <li>ओम का नियम लिखिए तथा इसका गणितीय सूत्र दीजिए।</li>
+  <li>विद्युत प्रतिरोध किन-किन कारकों पर निर्भर करता है?</li>
+  <li>श्रेणीक्रम और समानांतर क्रम में प्रतिरोधों के संयोजन में अंतर लिखिए।</li>
+  <li>विद्युत शक्ति क्या है? इसका SI मात्रक लिखिए।</li>
+  <li>विद्युत मोटर का सिद्धांत एवं कार्यविधि समझाइए।</li>
+  <li>विद्युत जनित्र का सिद्धांत एवं कार्यविधि लिखिए।</li>
+  <li>मानव नेत्र की कार्यविधि समझाइए।</li>
+  <li>निकट दृष्टिदोष और दूर दृष्टिदोष क्या हैं?</li>
+  <li>प्रकाश के अपवर्तन के नियम लिखिए।</li>
+  <li>अवतल दर्पण के उपयोग लिखिए।</li>
+  <li>श्वेत प्रकाश का वर्ण-विक्षेपण क्या है?</li>
+  <li>आकाश नीला क्यों दिखाई देता है?</li>
+  <li>विद्युत धारा और विभवांतर में संबंध लिखिए।</li>
+  <li>फ्यूज तार का क्या कार्य है?</li>
+  <li>नवीकरणीय और अनवीकरणीय ऊर्जा स्रोतों में अंतर लिखिए।</li>
+  <li>रासायनिक अभिक्रिया किसे कहते हैं? उदाहरण दीजिए।</li>
+  <li>संयोजन और वियोजन अभिक्रिया में अंतर लिखिए।</li>
+  <li>ऑक्सीकरण और अपचयन क्या हैं?</li>
+  <li>रासायनिक समीकरण को संतुलित क्यों किया जाता है?</li>
+  <li>अम्ल, क्षार और लवण की परिभाषा लिखिए।</li>
+  <li>pH स्केल क्या है? इसका महत्व लिखिए।</li>
+  <li>बेकिंग सोडा का रासायनिक नाम, सूत्र एवं उपयोग लिखिए।</li>
+  <li>धोने का सोडा क्या है? इसके उपयोग लिखिए।</li>
+  <li>प्लास्टर ऑफ पेरिस कैसे बनाया जाता है?</li>
+  <li>धातु और अधातु में अंतर लिखिए।</li>
+  <li>आयनिक यौगिकों के गुण लिखिए।</li>
+  <li>संक्षारण क्या है? इससे बचाव के उपाय लिखिए।</li>
+  <li>कार्बन की चतु:संयोजकता क्या है?</li>
+  <li>साबुन और अपमार्जक में अंतर लिखिए।</li>
+  <li>आधुनिक आवर्त नियम लिखिए।</li>
+  <li>प्रकाश संश्लेषण क्या है? इसका रासायनिक समीकरण लिखिए।</li>
+  <li>मानव पाचन तंत्र का वर्णन कीजिए।</li>
+  <li>मानव हृदय की संरचना एवं कार्य समझाइए।</li>
+  <li>मानव श्वसन तंत्र का वर्णन कीजिए।</li>
+  <li>नेफ्रॉन की संरचना एवं कार्य समझाइए।</li>
+  <li>धमनी और शिरा में अंतर लिखिए।</li>
+  <li>प्रतिवर्ती क्रिया क्या है?</li>
+  <li>मानव मस्तिष्क के प्रमुख भागों के कार्य लिखिए।</li>
+  <li>मानव में प्रजनन की प्रक्रिया समझाइए।</li>
+  <li>मेंडल के प्रयोग का वर्णन कीजिए।</li>
+  <li>मानव में लिंग निर्धारण कैसे होता है?</li>
+  <li>हार्मोन क्या हैं? इंसुलिन का कार्य लिखिए।</li>
+  <li>खाद्य श्रृंखला क्या है? उदाहरण दीजिए।</li>
+  <li>जैव निम्नीकरणीय और अजैव निम्नीकरणीय पदार्थों में अंतर लिखिए।</li>
+  <li>ओजोन परत का महत्व लिखिए।</li>
+ </ol>
+</section>
+
+<section class="section" id="notes">
+ <h2>📄 Free Notes</h2>
+ <p>अपनी PDF फाइलें GitHub में notes नाम के फोल्डर में अपलोड करें।</p>
+ <a class="action" href="notes/maths.pdf">Maths Notes PDF</a>
+ <a class="action" href="notes/science.pdf">Science Notes PDF</a>
+</section>
+
+<section class="section" id="downloads">
+ <h2>⬇️ Downloads</h2>
+ <p>यहाँ Maths और Science की उपलब्ध PDF फाइलें मिलेंगी।</p>
+</section>
+
+<section class="section" id="about">
+ <h2>🎓 About Academy</h2>
+ <p>SZ 10TH ACADEMY Bihar Board Class 10 के विद्यार्थियों के लिए अध्ययन और अभ्यास का प्लेटफॉर्म है।</p>
+</section>
+
+<section class="section" id="contact">
+ <h2>💬 Contact</h2>
+ <p>विद्यार्थियों के सुझाव और सहायता के लिए यह सेक्शन है।</p>
+</section>
+
+<footer>
+ © 2027 SZ 10TH ACADEMY<br><br>
+ Study Smart • Score High • Build Your Future
 </footer>
 
+<nav class="bottom">
+ <a href="#"><span>🏠</span>Home</a>
+ <a href="#courses"><span>📚</span>Courses</a>
+ <a href="#testMenu"><span>📝</span>Tests</a>
+ <a href="#downloads"><span>⬇️</span>Downloads</a>
+</nav>
+
+<script>
+// Format: Question|Option A|Option B|Option C|Option D|Correct option (0-3)
+const mathRaw = `
+2 और 3 का HCF क्या है?|1|2|3|6|0
+12 और 18 का HCF क्या है?|2|3|6|9|2
+15 और 25 का LCM क्या है?|50|75|100|125|1
+√2 कैसी संख्या है?|परिमेय|अपरिमेय|पूर्णांक|प्राकृतिक|1
+√9 का मान क्या है?|2|3|4|9|1
+0 किस प्रकार की संख्या है?|प्राकृतिक|पूर्णांक|अपरिमेय|इनमें से कोई नहीं|1
+सबसे छोटी अभाज्य संख्या कौन है?|0|1|2|3|2
+एकमात्र सम अभाज्य संख्या कौन है?|1|2|4|6|1
+बहुपद x²+3x+2 की घात क्या है?|1|2|3|0|1
+x²−5x+6 के शून्यक हैं?|1,6|2,3|−2,−3|1,5|1
+x²−9 के शून्यक हैं?|3,−3|9,−9|0,3|1,9|0
+बहुपद के शून्यक कितने हो सकते हैं यदि घात 2 है?|1 से अधिक नहीं|2 से अधिक नहीं|3|4|1
+द्विघात बहुपद का सामान्य रूप है?|ax+b|ax²+bx+c|ax³+b|a/x|1
+द्विघात समीकरण की घात क्या है?|1|2|3|4|1
+x²−4=0 के मूल हैं?|2,−2|4,−4|0,4|1,2|0
+x²−7x+12 के मूलों का योग?|7|12|−7|−12|0
+x²−7x+12 के मूलों का गुणनफल?|7|12|−7|−12|1
+विविक्तकर का सूत्र क्या है?|b²−4ac|a²−4bc|b²+4ac|a−b|0
+D=0 होने पर मूल कैसे होते हैं?|वास्तविक समान|काल्पनिक|असमान|कोई मूल नहीं|0
+D<0 होने पर वास्तविक मूलों की संख्या?|0|1|2|3|0
+दो रैखिक समीकरणों का ग्राफ क्या होता है?|वृत्त|सरल रेखाएँ|त्रिभुज|वर्ग|1
+संगत समीकरणों के हल कितने हो सकते हैं?|कम से कम एक|कभी नहीं|केवल दो|हमेशा शून्य|0
+समानांतर रेखाएँ कितने बिंदुओं पर मिलती हैं?|एक|दो|कोई नहीं|अनंत|2
+AP का पूरा नाम क्या है?|Arithmetic Progression|Average Point|Angle Pair|Area Process|0
+AP में समान अंतर को क्या कहते हैं?|माध्य|सार्व अंतर|गुणांक|अनुपात|1
+AP का nवाँ पद क्या है?|a+nd|a+(n−1)d|a−nd|nd−a|1
+AP के प्रथम n पदों का योग?|n/2[2a+(n−1)d]|a+nd|nd|n²|0
+3,7,11 में सार्व अंतर?|2|3|4|5|2
+AP 2,4,6 का अगला पद?|7|8|9|10|1
+त्रिभुज के कोणों का योग?|90°|180°|270°|360°|1
+समकोण का मान?|45°|60°|90°|180°|2
+पाइथागोरस प्रमेय किस त्रिभुज पर लागू होता है?|समबाहु|समकोण|विषमबाहु|कोई भी|1
+समरूप त्रिभुजों के संगत कोण?|असमान|बराबर|पूरक|शून्य|1
+sin 30° का मान?|1|1/2|√3/2|0|1
+cos 60° का मान?|1/2|1|0|√3|0
+tan 45° का मान?|0|1|√3|1/2|1
+sin 90° का मान?|0|1/2|1|√3|2
+cos 0° का मान?|0|1|1/2|−1|1
+sin²A+cos²A का मान?|0|1|2|A|1
+tan A किसके बराबर है?|sinA/cosA|cosA/sinA|1/sinA|1/cosA|0
+बिंदु (0,0) को क्या कहते हैं?|मध्य बिंदु|मूल बिंदु|शीर्ष|अक्ष|1
+x-अक्ष पर y निर्देशांक?|1|0|−1|2|1
+दो बिंदुओं की दूरी का सूत्र किस पर आधारित है?|पाइथागोरस|थेल्स|यूक्लिड|इनमें से कोई नहीं|0
+मध्यबिंदु का x निर्देशांक?|x1+x2| (x1+x2)/2|x1−x2|x1x2|1
+वृत्त की सबसे बड़ी जीवा?|त्रिज्या|व्यास|चाप|स्पर्श रेखा|1
+व्यास त्रिज्या का कितना होता है?|आधा|दोगुना|तीन गुना|बराबर|1
+वृत्त की परिधि?|2πr|πr²|πd²|r²|0
+वृत्त का क्षेत्रफल?|2πr|πr²|πd|r³|1
+π का लगभग मान?|2.14|3.14|4.13|1.41|1
+स्पर्श रेखा त्रिज्या पर कितने कोण पर होती है?|30°|45°|90°|180°|2
+बाहरी बिंदु से खींची स्पर्श रेखाएँ?|असमान|बराबर|लंबवत|समानांतर|1
+शंकु का आयतन?|πr²h/3|πrh|2πr|πr²|0
+बेलन का आयतन?|πr²h|2πr|πrl|4πr²|0
+गोले का आयतन?|4πr²|4πr³/3|πr²h|2πr|1
+घन का आयतन?|a²|a³|6a²|4a|1
+घन का कुल पृष्ठीय क्षेत्रफल?|a²|4a²|6a²|a³|2
+घनाभ का आयतन?|l+b+h|lbh|2(lb+bh)|lb|1
+माध्य का सूत्र?|योग/संख्या|संख्या/योग|सबसे बड़ा मान|सबसे छोटा मान|0
+माध्यिका क्या है?|बीच का मान|सबसे अधिक|सबसे कम|योग|0
+बहुलक क्या है?|सबसे अधिक बार आने वाला मान|मध्य मान|औसत|अंतर|0
+2,4,6 का माध्य?|3|4|5|6|1
+प्रायिकता का मान किस सीमा में होता है?|0 से 1|1 से 2|−1 से 1|0 से 10|0
+असंभव घटना की प्रायिकता?|0|1|1/2|2|0
+निश्चित घटना की प्रायिकता?|0|1|1/2|2|1
+एक सिक्के के परिणाम कितने?|1|2|3|4|1
+एक पासे पर कुल संभावित परिणाम?|4|5|6|8|2
+पासे पर सम संख्या कितनी?|2|3|4|5|1
+पासे पर 7 आने की प्रायिकता?|0|1|1/6|1/2|0
+1 से 10 तक कुल प्राकृतिक संख्याएँ?|9|10|11|12|1
+प्रथम n प्राकृतिक संख्याओं का योग?|n(n+1)/2|n²|2n|n−1|0
+प्रथम n विषम संख्याओं का योग?|n²|2n|n(n+1)|n/2|0
+प्रथम n सम संख्याओं का योग?|n²|n(n+1)|2n|n−1|1
+यदि x=2 तो x²+1?|3|4|5|6|2
+यदि x=3 तो 2x+1?|5|6|7|8|2
+5 का वर्ग?|10|15|20|25|3
+12 का वर्ग?|24|124|144|122|2
+√64 का मान?|6|7|8|9|2
+घनमूल 27?|2|3|4|9|1
+0.5 का भिन्न रूप?|1/2|1/3|1/4|2/3|0
+25% का भिन्न रूप?|1/2|1/3|1/4|3/4|2
+अनुपात 2:3 में कुल भाग?|2|3|5|6|2
+1 किलोमीटर में कितने मीटर?|100|500|1000|10000|2
+1 मीटर में कितने सेंटीमीटर?|10|100|1000|10000|1
+समांतर चतुर्भुज के सामने वाले कोण?|बराबर|90°|अलग|शून्य|0
+वर्ग के सभी कोण?|45°|60°|90°|120°|2
+आयत के विकर्ण?|बराबर|असमान|लंबवत हमेशा|शून्य|0
+वर्ग की सभी भुजाएँ?|असमान|बराबर|दोगुनी|आधी|1
+त्रिभुज का क्षेत्रफल?|आधार×ऊँचाई|1/2×आधार×ऊँचाई|2×आधार|आधार+ऊँचाई|1
+वृत्त का अर्धव्यास 7 cm हो तो व्यास?|7|14|21|28|1
+यदि दो कोण पूरक हैं तो योग?|90°|180°|270°|360°|1
+पूरक कोणों का योग?|90°|180°|360°|45°|0
+रेखीय युग्म का योग?|90°|180°|270°|360°|1
+`;
+
+const scienceRaw = `
+बल का SI मात्रक क्या है?|जूल|न्यूटन|वाट|पास्कल|1
+कार्य का SI मात्रक?|न्यूटन|जूल|वाट|एम्पियर|1
+शक्ति का SI मात्रक?|जूल|वाट|ओम|वोल्ट|1
+वेग का SI मात्रक?|m/s|m²|kg|न्यूटन|0
+प्रकाश की चाल सबसे अधिक कहाँ होती है?|जल|काँच|निर्वात|वायु|2
+समतल दर्पण में प्रतिबिंब कैसा होता है?|वास्तविक|आभासी और सीधा|उल्टा|छोटा हमेशा|1
+अवतल दर्पण का उपयोग?|वाहन का पीछे देखने का दर्पण|शेविंग दर्पण|सड़क दर्पण|खिड़की|1
+उत्तल दर्पण का उपयोग?|शेविंग|वाहनों का पीछे देखने का दर्पण|सौर कुकर|माइक्रोस्कोप|1
+लेंस की शक्ति का मात्रक?|मीटर|डायोप्टर|वाट|जूल|1
+निकट दृष्टिदोष में कौन सा लेंस?|उत्तल|अवतल|बेलनाकार|समतल|1
+दूर दृष्टिदोष में कौन सा लेंस?|अवतल|उत्तल|समतल|कोई नहीं|1
+मानव नेत्र में प्रतिबिंब कहाँ बनता है?|कॉर्निया|रेटिना|पुतली|परितारिका|1
+आँख में प्रकाश नियंत्रित कौन करता है?|रेटिना|परितारिका|दृष्टि तंत्रिका|लेंस|1
+प्रकाश का अपवर्तन किस कारण होता है?|माध्यम बदलने से चाल बदलना|ताप|ध्वनि|दाब|0
+इंद्रधनुष बनने का कारण?|परावर्तन मात्र|वर्ण विक्षेपण|चुंबकत्व|विद्युत|1
+आकाश नीला दिखने का कारण?|परावर्तन|प्रकाश का प्रकीर्णन|अपवर्तन|अवशोषण|1
+विद्युत धारा का SI मात्रक?|वोल्ट|एम्पियर|ओम|वाट|1
+विभवांतर का SI मात्रक?|एम्पियर|वोल्ट|ओम|जूल|1
+प्रतिरोध का SI मात्रक?|ओम|वाट|वोल्ट|कूलॉम|0
+ओम का नियम?|V=IR|P=VI|F=ma|W=Fs|0
+विद्युत शक्ति का सूत्र?|VI|IR|V/R|I/R|0
+विद्युत ऊर्जा की व्यावसायिक इकाई?|जूल|किलोवाट घंटा|वाट|एम्पियर|1
+फ्यूज तार किस क्रम में जोड़ा जाता है?|समानांतर|श्रेणी|दोनों|किसी में नहीं|1
+घरेलू परिपथ में उपकरण जोड़े जाते हैं?|श्रेणी|समानांतर|मिश्रित|कोई नहीं|1
+चुंबकीय क्षेत्र की SI इकाई?|टेस्ला|ओम|वाट|जूल|0
+विद्युत मोटर ऊर्जा बदलती है?|यांत्रिक से विद्युत|विद्युत से यांत्रिक|रासायनिक से प्रकाश|ध्वनि से विद्युत|1
+जनित्र ऊर्जा बदलता है?|विद्युत से यांत्रिक|यांत्रिक से विद्युत|ऊष्मा से ध्वनि|प्रकाश से ऊष्मा|1
+विद्युत चुंबकीय प्रेरण की खोज किसने की?|न्यूटन|फैराडे|ओम|आइंस्टीन|1
+नवीकरणीय ऊर्जा स्रोत?|कोयला|पेट्रोलियम|सौर ऊर्जा|प्राकृतिक गैस|2
+जीवाश्म ईंधन?|सौर|कोयला|पवन|ज्वारीय|1
+रासायनिक अभिक्रिया में नया क्या बनता है?|नया पदार्थ|केवल आकार|केवल रंग|कुछ नहीं|0
+मैग्नीशियम जलने पर कौन सा पदार्थ बनता है?|MgO|CO₂|NaCl|H₂O|0
+ऑक्सीकरण में सामान्यतः क्या होता है?|ऑक्सीजन का जुड़ना|ऑक्सीजन हटना|इलेक्ट्रॉन लेना|कुछ नहीं|0
+अपचयन में सामान्यतः क्या होता है?|ऑक्सीजन जुड़ना|ऑक्सीजन हटना|जलना|गलना|1
+संतुलित समीकरण किस नियम पर आधारित है?|ऊर्जा संरक्षण|द्रव्यमान संरक्षण|गुरुत्व|न्यूटन नियम|1
+अम्ल नीले लिटमस को क्या करता है?|लाल|नीला|हरा|पीला|0
+क्षार लाल लिटमस को क्या करता है?|लाल|नीला|पीला|काला|1
+pH 7 वाला विलयन?|अम्लीय|क्षारीय|उदासीन|लवणीय|2
+pH 7 से कम होने पर विलयन?|अम्लीय|क्षारीय|उदासीन|धात्विक|0
+शुद्ध जल का pH लगभग?|2|5|7|10|2
+HCl का नाम?|सल्फ्यूरिक अम्ल|हाइड्रोक्लोरिक अम्ल|नाइट्रिक अम्ल|एसिटिक अम्ल|1
+NaOH क्या है?|अम्ल|क्षार|लवण|धातु|1
+बेकिंग सोडा का सूत्र?|NaCl|NaHCO₃|Na₂CO₃|CaCO₃|1
+धोने के सोडे का सूत्र?|Na₂CO₃·10H₂O|NaCl|NaOH|CaO|0
+प्लास्टर ऑफ पेरिस का सूत्र?|CaSO₄·1/2H₂O|NaCl|CaCO₃|CaO|0
+साधारण नमक का सूत्र?|NaCl|KCl|HCl|NaOH|0
+लोहे पर जंग लगना किसका उदाहरण?|अपचयन|संक्षारण|उदासीनीकरण|वाष्पीकरण|1
+धातुएँ सामान्यतः कैसी होती हैं?|भंगुर|चमकदार|गैस|पारदर्शी|1
+कमरे के ताप पर द्रव धातु?|लोहा|पारा|ताँबा|एल्यूमिनियम|1
+सबसे अधिक तन्य धातुओं में से एक?|सोना|सल्फर|कार्बन|फॉस्फोरस|0
+ग्रेफाइट किसका अपररूप है?|ऑक्सीजन|कार्बन|नाइट्रोजन|सल्फर|1
+कार्बन की संयोजकता?|2|3|4|1|2
+मीथेन का सूत्र?|CH₄|C₂H₆|CO₂|CH₃OH|0
+एथेन का सूत्र?|CH₄|C₂H₆|C₂H₄|C₃H₈|1
+एथेनॉल का सूत्र?|C₂H₅OH|CH₄|CH₃COOH|C₆H₆|0
+सिरके में कौन सा अम्ल?|सिट्रिक|एसिटिक|लैक्टिक|सल्फ्यूरिक|1
+साबुन किसका लवण है?|फैटी अम्ल|खनिज अम्ल|हाइड्रोक्लोरिक|नाइट्रिक|0
+आधुनिक आवर्त नियम किस पर आधारित है?|परमाणु द्रव्यमान|परमाणु संख्या|घनत्व|आयतन|1
+आवर्त सारणी में क्षैतिज पंक्ति?|समूह|आवर्त|खंड|परिवार|1
+आवर्त सारणी में ऊर्ध्वाधर स्तंभ?|आवर्त|समूह|पंक्ति|परत|1
+प्रकाश संश्लेषण कहाँ होता है?|माइटोकॉन्ड्रिया|क्लोरोप्लास्ट|केंद्रक|राइबोसोम|1
+प्रकाश संश्लेषण में कौन सी गैस निकलती है?|CO₂|ऑक्सीजन|नाइट्रोजन|हाइड्रोजन|1
+पौधों में जल का परिवहन?|फ्लोएम|जाइलम|रंध्र|पत्ती|1
+भोजन का परिवहन किससे होता है?|जाइलम|फ्लोएम|जड़|तना|1
+मानव पाचन की शुरुआत कहाँ?|आमाशय|मुख|छोटी आँत|बड़ी आँत|1
+लार में कौन सा एंजाइम?|एमाइलेज|पेप्सिन|ट्रिप्सिन|लाइपेज|0
+पित्त रस कहाँ बनता है?|आमाशय|यकृत|अग्न्याशय|गुर्दा|1
+भोजन का अधिकतर अवशोषण कहाँ?|मुख|छोटी आँत|बड़ी आँत|ग्रासनली|1
+मानव हृदय में कितने कक्ष?|2|3|4|5|2
+रक्त में ऑक्सीजन कौन ले जाता है?|प्लेटलेट|हीमोग्लोबिन|प्लाज्मा मात्र|श्वेत कोशिका|1
+रक्त का थक्का बनाने में सहायक?|RBC|WBC|प्लेटलेट|प्लाज्मा|2
+मानव में उत्सर्जन का प्रमुख अंग?|हृदय|गुर्दा|फेफड़ा|आमाशय|1
+नेफ्रॉन किसकी इकाई है?|हृदय|गुर्दा|फेफड़ा|यकृत|1
+श्वसन में कौन सी गैस उपयोग होती है?|CO₂|ऑक्सीजन|नाइट्रोजन|हाइड्रोजन|1
+मानव में गैसों का आदान-प्रदान कहाँ?|श्वासनली|वायुकोष|नाक|स्वरयंत्र|1
+तंत्रिका तंत्र की इकाई?|नेफ्रॉन|न्यूरॉन|कोशिका भित्ति|रक्त|1
+प्रतिवर्ती क्रिया का नियंत्रण मुख्यतः?|मेरुरज्जु|हृदय|यकृत|आमाशय|0
+मस्तिष्क का कौन सा भाग संतुलन रखता है?|प्रमस्तिष्क|अनुमस्तिष्क|मेडुला|थैलेमस|1
+पौधों में वृद्धि हार्मोन?|ऑक्सिन|इंसुलिन|थायरॉक्सिन|एड्रेनालिन|0
+इंसुलिन कहाँ बनता है?|यकृत|अग्न्याशय|गुर्दा|हृदय|1
+थायरॉक्सिन के निर्माण के लिए आवश्यक?|लोहा|आयोडीन|कैल्शियम|सोडियम|1
+मानव में नर जनन कोशिका?|अंडाणु|शुक्राणु|युग्मनज|भ्रूण|1
+मानव में मादा जनन कोशिका?|शुक्राणु|अंडाणु|रक्त|ऊतक|1
+निषेचन का अर्थ?|युग्मकों का संलयन|कोशिका विभाजन|श्वसन|पाचन|0
+वंशागति की इकाई?|जीन|ऊतक|अंग|रक्त|0
+मेंडल ने प्रयोग किस पौधे पर किया?|मटर|गेहूँ|धान|गुलाब|0
+मनुष्य में सामान्य गुणसूत्र संख्या?|23|44|46|48|2
+लिंग निर्धारण में पुरुष के गुणसूत्र?|XX|XY|YY|XO|1
+खाद्य श्रृंखला की शुरुआत सामान्यतः?|उत्पादक|मांसाहारी|अपघटक|परजीवी|0
+हरे पौधे कहलाते हैं?|उपभोक्ता|उत्पादक|अपघटक|परजीवी|1
+ओजोन परत किससे रक्षा करती है?|इन्फ्रारेड|UV किरणें|ध्वनि|रेडियो तरंग|1
+जैव निम्नीकरणीय पदार्थ?|प्लास्टिक|कागज|काँच|धातु|1
+अपघटक का उदाहरण?|बाघ|कवक|हिरण|घास|1
+पर्यावरण में ऊर्जा का मुख्य स्रोत?|चंद्रमा|सूर्य|मिट्टी|जल|1
+`;
+
+function parseBank(raw){
+ return raw.trim().split("\n").map(line=>{
+  const p=line.split("|");
+  return {q:p[0],o:p.slice(1,5),a:Number(p[5])};
+ });
+}
+const banks={math:parseBank(mathRaw),science:parseBank(scienceRaw)};
+let currentQuestions=[];
+let currentAnswers=[];
+let currentTitle="";
+
+function makeButtons(){
+ for(let s=1;s<=5;s++){
+  document.getElementById("mathButtons").innerHTML +=
+   `<button class="small-action" onclick="startTest('math',${s})">Maths Set ${s}</button>`;
+  document.getElementById("scienceButtons").innerHTML +=
+   `<button class="small-action" onclick="startTest('science',${s})">Science Set ${s}</button>`;
+ }
+}
+makeButtons();
+
+function startTest(subject,set){
+ const bank=banks[subject];
+ const start=(set-1)*20;
+ currentQuestions=bank.slice(start,start+20);
+ currentTitle=(subject==="math"?"Maths":"Science")+" Test Set "+set;
+ showQuiz();
+}
+
+function startFull(subject){
+ currentQuestions=banks[subject];
+ currentTitle=(subject==="math"?"Maths":"Science")+" Full Objective Practice";
+ showQuiz();
+}
+
+function showQuiz(){
+ if(!currentQuestions.length){
+  alert("Questions available nahi hain.");
+  return;
+ }
+ currentAnswers=[];
+ document.getElementById("quizTitle").textContent=currentTitle;
+ document.getElementById("quizInfo").textContent=
+  "कुल प्रश्न: "+currentQuestions.length+" | हर प्रश्न का 1 अंक";
+ document.getElementById("quizResult").innerHTML="";
+ document.getElementById("submitBtn").classList.remove("hidden");
+ let html="";
+ currentQuestions.forEach((q,i)=>{
+  html+=`<div class="question"><h4>${i+1}. ${q.q}</h4>`;
+  q.o.forEach((option,j)=>{
+   html+=`<label class="option"><input type="radio" name="q${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${option}</label>`;
+  });
+  html+="</div>";
+ });
+ document.getElementById("quizForm").innerHTML=html;
+ document.getElementById("quizArea").classList.remove("hidden");
+ document.getElementById("quizArea").scrollIntoView({behavior:"smooth"});
+}
+
+function submitQuiz(){
+ let score=0,attempted=0,review="";
+ currentQuestions.forEach((q,i)=>{
+  const chosen=document.querySelector(`input[name="q${i}"]:checked`);
+  const answer=chosen?Number(chosen.value):-1;
+  if(answer!==-1)attempted++;
+  if(answer===q.a)score++;
+  review+=`<p style="margin:10px 0"><b>${i+1}. ${q.q}</b><br>
+   आपका उत्तर: ${answer===-1?"नहीं दिया":q.o[answer]}<br>
+   सही उत्तर: <b style="color:green">${q.o[q.a]}</b>
+   ${answer===q.a?"✅":"❌"}</p>`;
+ });
+ const percent=Math.round(score/currentQuestions.length*100);
+ document.getElementById("quizResult").innerHTML=
+  `<div class="result">
+   <h2>🎉 आपका परिणाम</h2>
+   <h3>अंक: ${score} / ${currentQuestions.length}</h3>
+   <p>Attempt किए: ${attempted}</p>
+   <p>गलत/छोड़े: ${currentQuestions.length-score}</p>
+   <p>Percentage: ${percent}%</p>
+   <hr style="margin:12px 0">
+   <h3>Answer Review</h3>${review}
+  </div>`;
+ document.getElementById("submitBtn").classList.add("hidden");
+ document.getElementById("quizResult").scrollIntoView({behavior:"smooth"});
+}
+
+function closeQuiz(){
+ document.getElementById("quizArea").classList.add("hidden");
+ document.getElementById("quizForm").innerHTML="";
+ document.getElementById("quizResult").innerHTML="";
+}
+</script>
 </body>
 </html>
